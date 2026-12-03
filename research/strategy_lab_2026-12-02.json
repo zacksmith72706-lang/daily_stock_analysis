@@ -1,0 +1,3567 @@
+{
+  "made": "2026-12-02",
+  "versions_total": 249,
+  "luck_bar_t": 3.72,
+  "coverage": {
+    "NVDA": "1472 days, 2021-01-04 to 2026-12-01",
+    "QQQ": "1471 days, 2021-01-04 to 2026-11-30",
+    "SQQQ": "1440 days, 2021-01-04 to 2026-11-30",
+    "IREN": "709 days, 2021-11-18 to 2026-11-30",
+    "ASTS": "749 days, 2021-01-14 to 2026-11-30",
+    "MARA": "1468 days, 2021-01-04 to 2026-11-30",
+    "EWZ": "1439 days, 2021-01-04 to 2026-11-30",
+    "PZG": "not tested: only 6 usable days",
+    "AAPL": "1471 days, 2021-01-04 to 2026-11-30",
+    "TSLA": "1471 days, 2021-01-04 to 2026-11-30",
+    "NFLX": "1385 days, 2021-01-04 to 2026-11-30"
+  },
+  "lookahead_cheat_caught": true,
+  "strategies": {
+    "ORB5": {
+      "family": "opening range",
+      "note": "first close above the 5-min range; stop range low",
+      "lookahead": "PASS",
+      "all": {
+        "trades": 9071,
+        "win_pct": 40.3,
+        "avg_R": -0.0369,
+        "avg_R_before_costs": 0.0449,
+        "avg_R_double_costs": -0.1187,
+        "pf": 0.92,
+        "t": -3.19
+      },
+      "dev": {
+        "trades": 4215,
+        "win_pct": 40.1,
+        "avg_R": -0.0447,
+        "avg_R_before_costs": 0.0441,
+        "avg_R_double_costs": -0.1334,
+        "pf": 0.91,
+        "t": -2.55
+      },
+      "test": {
+        "trades": 4856,
+        "win_pct": 40.4,
+        "avg_R": -0.0302,
+        "avg_R_before_costs": 0.0457,
+        "avg_R_double_costs": -0.106,
+        "pf": 0.94,
+        "t": -1.96
+      },
+      "account": {
+        "trades": 4217,
+        "net_usd": -12226.0,
+        "max_drawdown_usd": 24318.0,
+        "days_traded_pct": 100.0
+      },
+      "by_symbol": {
+        "AAPL": {
+          "trades": 985,
+          "win_pct": 42.4,
+          "avg_R": -0.0269,
+          "avg_R_before_costs": 0.0335,
+          "avg_R_double_costs": -0.0874,
+          "pf": 0.94,
+          "t": -0.83,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "ASTS": {
+          "trades": 499,
+          "win_pct": 40.9,
+          "avg_R": 0.0161,
+          "avg_R_before_costs": 0.0825,
+          "avg_R_double_costs": -0.0503,
+          "pf": 1.03,
+          "t": 0.31,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "EWZ": {
+          "trades": 1103,
+          "win_pct": 34.5,
+          "avg_R": -0.213,
+          "avg_R_before_costs": -0.0067,
+          "avg_R_double_costs": -0.4193,
+          "pf": 0.67,
+          "t": -5.79,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "IREN": {
+          "trades": 466,
+          "win_pct": 42.5,
+          "avg_R": -0.0034,
+          "avg_R_before_costs": 0.0611,
+          "avg_R_double_costs": -0.0678,
+          "pf": 0.99,
+          "t": -0.07,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "MARA": {
+          "trades": 1016,
+          "win_pct": 37.6,
+          "avg_R": -0.0685,
+          "avg_R_before_costs": -0.0096,
+          "avg_R_double_costs": -0.1275,
+          "pf": 0.86,
+          "t": -2.02,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NFLX": {
+          "trades": 894,
+          "win_pct": 43.4,
+          "avg_R": -0.0079,
+          "avg_R_before_costs": 0.0541,
+          "avg_R_double_costs": -0.0699,
+          "pf": 0.98,
+          "t": -0.22,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NVDA": {
+          "trades": 967,
+          "win_pct": 44.2,
+          "avg_R": 0.0147,
+          "avg_R_before_costs": 0.0699,
+          "avg_R_double_costs": -0.0405,
+          "pf": 1.04,
+          "t": 0.45,
+          "verdict": "PROMISING"
+        },
+        "QQQ": {
+          "trades": 1123,
+          "win_pct": 40.4,
+          "avg_R": -0.0435,
+          "avg_R_before_costs": 0.0851,
+          "avg_R_double_costs": -0.1721,
+          "pf": 0.92,
+          "t": -1.26,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "SQQQ": {
+          "trades": 1064,
+          "win_pct": 36.2,
+          "avg_R": -0.0284,
+          "avg_R_before_costs": 0.0187,
+          "avg_R_double_costs": -0.0756,
+          "pf": 0.94,
+          "t": -0.8,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "TSLA": {
+          "trades": 954,
+          "win_pct": 43.5,
+          "avg_R": 0.0649,
+          "avg_R_before_costs": 0.0947,
+          "avg_R_double_costs": 0.0351,
+          "pf": 1.17,
+          "t": 1.97,
+          "verdict": "PROMISING"
+        }
+      },
+      "by_year": {
+        "2021": {
+          "trades": 1301,
+          "win_pct": 42.5,
+          "avg_R": -0.0024,
+          "avg_R_before_costs": 0.0903,
+          "avg_R_double_costs": -0.0951,
+          "pf": 1.0,
+          "t": -0.08
+        },
+        "2022": {
+          "trades": 1451,
+          "win_pct": 37.7,
+          "avg_R": -0.0698,
+          "avg_R_before_costs": 0.0063,
+          "avg_R_double_costs": -0.146,
+          "pf": 0.87,
+          "t": -2.33
+        },
+        "2023": {
+          "trades": 1463,
+          "win_pct": 40.3,
+          "avg_R": -0.0572,
+          "avg_R_before_costs": 0.0404,
+          "avg_R_double_costs": -0.1549,
+          "pf": 0.89,
+          "t": -1.95
+        },
+        "2024": {
+          "trades": 1675,
+          "win_pct": 39.5,
+          "avg_R": -0.0309,
+          "avg_R_before_costs": 0.0629,
+          "avg_R_double_costs": -0.1248,
+          "pf": 0.94,
+          "t": -1.12
+        },
+        "2025": {
+          "trades": 1683,
+          "win_pct": 39.8,
+          "avg_R": -0.0416,
+          "avg_R_before_costs": 0.0344,
+          "avg_R_double_costs": -0.1176,
+          "pf": 0.91,
+          "t": -1.61
+        },
+        "2026": {
+          "trades": 1498,
+          "win_pct": 42.1,
+          "avg_R": -0.0165,
+          "avg_R_before_costs": 0.0389,
+          "avg_R_double_costs": -0.0719,
+          "pf": 0.96,
+          "t": -0.62
+        }
+      },
+      "verdict": "DOES NOT HOLD UP"
+    },
+    "ORB15": {
+      "family": "opening range",
+      "note": "baseline: first close above the 15-min range; stop range low",
+      "lookahead": "PASS",
+      "all": {
+        "trades": 8203,
+        "win_pct": 43.4,
+        "avg_R": -0.0097,
+        "avg_R_before_costs": 0.0472,
+        "avg_R_double_costs": -0.0667,
+        "pf": 0.98,
+        "t": -0.9
+      },
+      "dev": {
+        "trades": 3836,
+        "win_pct": 43.3,
+        "avg_R": -0.0152,
+        "avg_R_before_costs": 0.043,
+        "avg_R_double_costs": -0.0733,
+        "pf": 0.96,
+        "t": -0.94
+      },
+      "test": {
+        "trades": 4367,
+        "win_pct": 43.6,
+        "avg_R": -0.0049,
+        "avg_R_before_costs": 0.051,
+        "avg_R_double_costs": -0.0608,
+        "pf": 0.99,
+        "t": -0.34
+      },
+      "account": {
+        "trades": 4293,
+        "net_usd": 4657.0,
+        "max_drawdown_usd": 10317.0,
+        "days_traded_pct": 100.0
+      },
+      "by_symbol": {
+        "AAPL": {
+          "trades": 892,
+          "win_pct": 45.2,
+          "avg_R": -0.0142,
+          "avg_R_before_costs": 0.034,
+          "avg_R_double_costs": -0.0624,
+          "pf": 0.96,
+          "t": -0.48,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "ASTS": {
+          "trades": 437,
+          "win_pct": 46.0,
+          "avg_R": 0.049,
+          "avg_R_before_costs": 0.0871,
+          "avg_R_double_costs": 0.0108,
+          "pf": 1.13,
+          "t": 1.04,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "EWZ": {
+          "trades": 1001,
+          "win_pct": 38.2,
+          "avg_R": -0.1088,
+          "avg_R_before_costs": 0.0123,
+          "avg_R_double_costs": -0.2299,
+          "pf": 0.79,
+          "t": -3.24,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "IREN": {
+          "trades": 420,
+          "win_pct": 43.3,
+          "avg_R": -0.0297,
+          "avg_R_before_costs": 0.0179,
+          "avg_R_double_costs": -0.0772,
+          "pf": 0.92,
+          "t": -0.67,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "MARA": {
+          "trades": 914,
+          "win_pct": 41.0,
+          "avg_R": -0.0407,
+          "avg_R_before_costs": 0.0033,
+          "avg_R_double_costs": -0.0848,
+          "pf": 0.9,
+          "t": -1.27,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NFLX": {
+          "trades": 799,
+          "win_pct": 45.1,
+          "avg_R": -0.01,
+          "avg_R_before_costs": 0.0391,
+          "avg_R_double_costs": -0.0591,
+          "pf": 0.97,
+          "t": -0.31,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NVDA": {
+          "trades": 871,
+          "win_pct": 45.6,
+          "avg_R": -0.0077,
+          "avg_R_before_costs": 0.0367,
+          "avg_R_double_costs": -0.052,
+          "pf": 0.98,
+          "t": -0.26,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "QQQ": {
+          "trades": 1038,
+          "win_pct": 45.4,
+          "avg_R": 0.0006,
+          "avg_R_before_costs": 0.0936,
+          "avg_R_double_costs": -0.0924,
+          "pf": 1.0,
+          "t": 0.02,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "SQQQ": {
+          "trades": 969,
+          "win_pct": 40.8,
+          "avg_R": 0.0447,
+          "avg_R_before_costs": 0.0772,
+          "avg_R_double_costs": 0.0123,
+          "pf": 1.1,
+          "t": 1.24,
+          "verdict": "PROMISING"
+        },
+        "TSLA": {
+          "trades": 862,
+          "win_pct": 46.2,
+          "avg_R": 0.0475,
+          "avg_R_before_costs": 0.071,
+          "avg_R_double_costs": 0.024,
+          "pf": 1.14,
+          "t": 1.56,
+          "verdict": "PROMISING"
+        }
+      },
+      "by_year": {
+        "2021": {
+          "trades": 1185,
+          "win_pct": 44.1,
+          "avg_R": -0.0153,
+          "avg_R_before_costs": 0.0464,
+          "avg_R_double_costs": -0.077,
+          "pf": 0.96,
+          "t": -0.55
+        },
+        "2022": {
+          "trades": 1320,
+          "win_pct": 41.5,
+          "avg_R": -0.0325,
+          "avg_R_before_costs": 0.0156,
+          "avg_R_double_costs": -0.0807,
+          "pf": 0.93,
+          "t": -1.16
+        },
+        "2023": {
+          "trades": 1331,
+          "win_pct": 44.4,
+          "avg_R": 0.0021,
+          "avg_R_before_costs": 0.067,
+          "avg_R_double_costs": -0.0628,
+          "pf": 1.0,
+          "t": 0.08
+        },
+        "2024": {
+          "trades": 1513,
+          "win_pct": 41.9,
+          "avg_R": -0.0211,
+          "avg_R_before_costs": 0.0429,
+          "avg_R_double_costs": -0.0851,
+          "pf": 0.95,
+          "t": -0.83
+        },
+        "2025": {
+          "trades": 1527,
+          "win_pct": 43.9,
+          "avg_R": 0.0056,
+          "avg_R_before_costs": 0.0642,
+          "avg_R_double_costs": -0.0529,
+          "pf": 1.01,
+          "t": 0.23
+        },
+        "2026": {
+          "trades": 1327,
+          "win_pct": 45.0,
+          "avg_R": 0.0014,
+          "avg_R_before_costs": 0.0451,
+          "avg_R_double_costs": -0.0422,
+          "pf": 1.0,
+          "t": 0.06
+        }
+      },
+      "verdict": "DOES NOT HOLD UP"
+    },
+    "ORB30": {
+      "family": "opening range",
+      "note": "first close above the 30-min range; stop range low",
+      "lookahead": "PASS",
+      "all": {
+        "trades": 7327,
+        "win_pct": 46.2,
+        "avg_R": -0.0107,
+        "avg_R_before_costs": 0.0353,
+        "avg_R_double_costs": -0.0567,
+        "pf": 0.97,
+        "t": -1.1
+      },
+      "dev": {
+        "trades": 3418,
+        "win_pct": 47.8,
+        "avg_R": 0.0061,
+        "avg_R_before_costs": 0.0522,
+        "avg_R_double_costs": -0.0401,
+        "pf": 1.02,
+        "t": 0.41
+      },
+      "test": {
+        "trades": 3909,
+        "win_pct": 44.8,
+        "avg_R": -0.0254,
+        "avg_R_before_costs": 0.0205,
+        "avg_R_double_costs": -0.0713,
+        "pf": 0.92,
+        "t": -1.98
+      },
+      "account": {
+        "trades": 4193,
+        "net_usd": -697.0,
+        "max_drawdown_usd": 14861.0,
+        "days_traded_pct": 99.9
+      },
+      "by_symbol": {
+        "AAPL": {
+          "trades": 805,
+          "win_pct": 46.5,
+          "avg_R": -0.0318,
+          "avg_R_before_costs": 0.0102,
+          "avg_R_double_costs": -0.0739,
+          "pf": 0.9,
+          "t": -1.21,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "ASTS": {
+          "trades": 385,
+          "win_pct": 48.8,
+          "avg_R": 0.022,
+          "avg_R_before_costs": 0.0531,
+          "avg_R_double_costs": -0.0092,
+          "pf": 1.07,
+          "t": 0.51,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "EWZ": {
+          "trades": 891,
+          "win_pct": 41.1,
+          "avg_R": -0.0625,
+          "avg_R_before_costs": 0.0312,
+          "avg_R_double_costs": -0.1561,
+          "pf": 0.84,
+          "t": -2.06,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "IREN": {
+          "trades": 371,
+          "win_pct": 45.0,
+          "avg_R": -0.038,
+          "avg_R_before_costs": 0.0026,
+          "avg_R_double_costs": -0.0786,
+          "pf": 0.88,
+          "t": -0.93,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "MARA": {
+          "trades": 806,
+          "win_pct": 44.4,
+          "avg_R": -0.0236,
+          "avg_R_before_costs": 0.0131,
+          "avg_R_double_costs": -0.0603,
+          "pf": 0.93,
+          "t": -0.79,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NFLX": {
+          "trades": 716,
+          "win_pct": 46.2,
+          "avg_R": -0.0181,
+          "avg_R_before_costs": 0.0206,
+          "avg_R_double_costs": -0.0567,
+          "pf": 0.94,
+          "t": -0.62,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NVDA": {
+          "trades": 786,
+          "win_pct": 48.6,
+          "avg_R": -0.0011,
+          "avg_R_before_costs": 0.0367,
+          "avg_R_double_costs": -0.0389,
+          "pf": 1.0,
+          "t": -0.04,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "QQQ": {
+          "trades": 941,
+          "win_pct": 49.9,
+          "avg_R": 0.0171,
+          "avg_R_before_costs": 0.0905,
+          "avg_R_double_costs": -0.0563,
+          "pf": 1.05,
+          "t": 0.59,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "SQQQ": {
+          "trades": 863,
+          "win_pct": 43.0,
+          "avg_R": 0.0002,
+          "avg_R_before_costs": 0.0251,
+          "avg_R_double_costs": -0.0247,
+          "pf": 1.0,
+          "t": 0.01,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "TSLA": {
+          "trades": 763,
+          "win_pct": 49.4,
+          "avg_R": 0.0328,
+          "avg_R_before_costs": 0.0528,
+          "avg_R_double_costs": 0.0128,
+          "pf": 1.12,
+          "t": 1.2,
+          "verdict": "DOES NOT HOLD UP"
+        }
+      },
+      "by_year": {
+        "2021": {
+          "trades": 1067,
+          "win_pct": 48.2,
+          "avg_R": 0.0183,
+          "avg_R_before_costs": 0.067,
+          "avg_R_double_costs": -0.0304,
+          "pf": 1.06,
+          "t": 0.7
+        },
+        "2022": {
+          "trades": 1170,
+          "win_pct": 46.3,
+          "avg_R": -0.0117,
+          "avg_R_before_costs": 0.0271,
+          "avg_R_double_costs": -0.0506,
+          "pf": 0.97,
+          "t": -0.46
+        },
+        "2023": {
+          "trades": 1181,
+          "win_pct": 48.9,
+          "avg_R": 0.0126,
+          "avg_R_before_costs": 0.0637,
+          "avg_R_double_costs": -0.0384,
+          "pf": 1.04,
+          "t": 0.5
+        },
+        "2024": {
+          "trades": 1363,
+          "win_pct": 43.0,
+          "avg_R": -0.035,
+          "avg_R_before_costs": 0.0174,
+          "avg_R_double_costs": -0.0874,
+          "pf": 0.9,
+          "t": -1.54
+        },
+        "2025": {
+          "trades": 1378,
+          "win_pct": 44.8,
+          "avg_R": -0.0335,
+          "avg_R_before_costs": 0.0139,
+          "avg_R_double_costs": -0.0809,
+          "pf": 0.9,
+          "t": -1.55
+        },
+        "2026": {
+          "trades": 1168,
+          "win_pct": 46.9,
+          "avg_R": -0.0045,
+          "avg_R_before_costs": 0.032,
+          "avg_R_double_costs": -0.0411,
+          "pf": 0.98,
+          "t": -0.21
+        }
+      },
+      "verdict": "DOES NOT HOLD UP"
+    },
+    "PDH": {
+      "family": "breakout",
+      "note": "baseline: close above prior day high; stop 0.5 ATR",
+      "lookahead": "PASS",
+      "all": {
+        "trades": 5742,
+        "win_pct": 46.7,
+        "avg_R": 0.0011,
+        "avg_R_before_costs": 0.0389,
+        "avg_R_double_costs": -0.0368,
+        "pf": 1.0,
+        "t": 0.09
+      },
+      "dev": {
+        "trades": 2639,
+        "win_pct": 48.8,
+        "avg_R": 0.0231,
+        "avg_R_before_costs": 0.0613,
+        "avg_R_double_costs": -0.0152,
+        "pf": 1.07,
+        "t": 1.36
+      },
+      "test": {
+        "trades": 3103,
+        "win_pct": 45.0,
+        "avg_R": -0.0177,
+        "avg_R_before_costs": 0.0199,
+        "avg_R_double_costs": -0.0552,
+        "pf": 0.95,
+        "t": -1.14
+      },
+      "account": {
+        "trades": 3782,
+        "net_usd": -4520.0,
+        "max_drawdown_usd": 17946.0,
+        "days_traded_pct": 99.1
+      },
+      "by_symbol": {
+        "AAPL": {
+          "trades": 685,
+          "win_pct": 48.3,
+          "avg_R": -0.0203,
+          "avg_R_before_costs": 0.0209,
+          "avg_R_double_costs": -0.0615,
+          "pf": 0.94,
+          "t": -0.65,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "ASTS": {
+          "trades": 297,
+          "win_pct": 45.8,
+          "avg_R": 0.0683,
+          "avg_R_before_costs": 0.0898,
+          "avg_R_double_costs": 0.0467,
+          "pf": 1.19,
+          "t": 1.22,
+          "verdict": "PROMISING"
+        },
+        "EWZ": {
+          "trades": 666,
+          "win_pct": 44.7,
+          "avg_R": -0.0512,
+          "avg_R_before_costs": 0.0117,
+          "avg_R_double_costs": -0.1141,
+          "pf": 0.86,
+          "t": -1.61,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "IREN": {
+          "trades": 319,
+          "win_pct": 43.3,
+          "avg_R": -0.0297,
+          "avg_R_before_costs": 0.0052,
+          "avg_R_double_costs": -0.0646,
+          "pf": 0.92,
+          "t": -0.61,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "MARA": {
+          "trades": 608,
+          "win_pct": 41.3,
+          "avg_R": -0.0307,
+          "avg_R_before_costs": 0.0038,
+          "avg_R_double_costs": -0.0653,
+          "pf": 0.92,
+          "t": -0.81,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NFLX": {
+          "trades": 577,
+          "win_pct": 46.6,
+          "avg_R": 0.0222,
+          "avg_R_before_costs": 0.0572,
+          "avg_R_double_costs": -0.0128,
+          "pf": 1.06,
+          "t": 0.61,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NVDA": {
+          "trades": 652,
+          "win_pct": 49.8,
+          "avg_R": 0.051,
+          "avg_R_before_costs": 0.0886,
+          "avg_R_double_costs": 0.0134,
+          "pf": 1.16,
+          "t": 1.52,
+          "verdict": "PROMISING"
+        },
+        "QQQ": {
+          "trades": 725,
+          "win_pct": 52.3,
+          "avg_R": -0.0034,
+          "avg_R_before_costs": 0.0527,
+          "avg_R_double_costs": -0.0595,
+          "pf": 0.99,
+          "t": -0.11,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "SQQQ": {
+          "trades": 584,
+          "win_pct": 43.0,
+          "avg_R": 0.0079,
+          "avg_R_before_costs": 0.0263,
+          "avg_R_double_costs": -0.0105,
+          "pf": 1.02,
+          "t": 0.21,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "TSLA": {
+          "trades": 629,
+          "win_pct": 48.3,
+          "avg_R": 0.0218,
+          "avg_R_before_costs": 0.042,
+          "avg_R_double_costs": 0.0017,
+          "pf": 1.06,
+          "t": 0.63,
+          "verdict": "PROMISING"
+        }
+      },
+      "by_year": {
+        "2021": {
+          "trades": 826,
+          "win_pct": 51.1,
+          "avg_R": 0.0463,
+          "avg_R_before_costs": 0.0871,
+          "avg_R_double_costs": 0.0054,
+          "pf": 1.14,
+          "t": 1.52
+        },
+        "2022": {
+          "trades": 868,
+          "win_pct": 50.2,
+          "avg_R": 0.046,
+          "avg_R_before_costs": 0.0772,
+          "avg_R_double_costs": 0.0148,
+          "pf": 1.14,
+          "t": 1.6
+        },
+        "2023": {
+          "trades": 945,
+          "win_pct": 45.4,
+          "avg_R": -0.0183,
+          "avg_R_before_costs": 0.0242,
+          "avg_R_double_costs": -0.0607,
+          "pf": 0.95,
+          "t": -0.63
+        },
+        "2024": {
+          "trades": 1047,
+          "win_pct": 44.4,
+          "avg_R": -0.0137,
+          "avg_R_before_costs": 0.027,
+          "avg_R_double_costs": -0.0545,
+          "pf": 0.96,
+          "t": -0.48
+        },
+        "2025": {
+          "trades": 1102,
+          "win_pct": 44.7,
+          "avg_R": -0.0304,
+          "avg_R_before_costs": 0.0078,
+          "avg_R_double_costs": -0.0687,
+          "pf": 0.91,
+          "t": -1.2
+        },
+        "2026": {
+          "trades": 954,
+          "win_pct": 45.8,
+          "avg_R": -0.0073,
+          "avg_R_before_costs": 0.026,
+          "avg_R_double_costs": -0.0406,
+          "pf": 0.98,
+          "t": -0.27
+        }
+      },
+      "verdict": "DOES NOT HOLD UP"
+    },
+    "NHV2": {
+      "family": "breakout",
+      "note": "new day high on 2x volume after 10:30 CT; stop 30-min low",
+      "lookahead": "PASS",
+      "all": {
+        "trades": 2508,
+        "win_pct": 42.4,
+        "avg_R": -0.0618,
+        "avg_R_before_costs": 0.0424,
+        "avg_R_double_costs": -0.1661,
+        "pf": 0.86,
+        "t": -3.08
+      },
+      "dev": {
+        "trades": 1233,
+        "win_pct": 43.7,
+        "avg_R": -0.0417,
+        "avg_R_before_costs": 0.0604,
+        "avg_R_double_costs": -0.1438,
+        "pf": 0.9,
+        "t": -1.48
+      },
+      "test": {
+        "trades": 1275,
+        "win_pct": 41.1,
+        "avg_R": -0.0813,
+        "avg_R_before_costs": 0.025,
+        "avg_R_double_costs": -0.1876,
+        "pf": 0.83,
+        "t": -2.84
+      },
+      "account": {
+        "trades": 1724,
+        "net_usd": -13890.0,
+        "max_drawdown_usd": 21961.0,
+        "days_traded_pct": 77.8
+      },
+      "by_symbol": {
+        "AAPL": {
+          "trades": 223,
+          "win_pct": 42.6,
+          "avg_R": -0.1167,
+          "avg_R_before_costs": -0.0155,
+          "avg_R_double_costs": -0.218,
+          "pf": 0.73,
+          "t": -1.94,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "ASTS": {
+          "trades": 147,
+          "win_pct": 44.2,
+          "avg_R": 0.0377,
+          "avg_R_before_costs": 0.1012,
+          "avg_R_double_costs": -0.0257,
+          "pf": 1.09,
+          "t": 0.43,
+          "verdict": "PROMISING"
+        },
+        "EWZ": {
+          "trades": 295,
+          "win_pct": 41.0,
+          "avg_R": -0.1018,
+          "avg_R_before_costs": 0.0751,
+          "avg_R_double_costs": -0.2786,
+          "pf": 0.78,
+          "t": -1.76,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "IREN": {
+          "trades": 126,
+          "win_pct": 40.5,
+          "avg_R": -0.115,
+          "avg_R_before_costs": -0.0187,
+          "avg_R_double_costs": -0.2113,
+          "pf": 0.77,
+          "t": -1.24,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "MARA": {
+          "trades": 281,
+          "win_pct": 40.6,
+          "avg_R": -0.1296,
+          "avg_R_before_costs": -0.0467,
+          "avg_R_double_costs": -0.2124,
+          "pf": 0.74,
+          "t": -2.15,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NFLX": {
+          "trades": 254,
+          "win_pct": 45.3,
+          "avg_R": -0.035,
+          "avg_R_before_costs": 0.0674,
+          "avg_R_double_costs": -0.1373,
+          "pf": 0.92,
+          "t": -0.53,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NVDA": {
+          "trades": 242,
+          "win_pct": 41.7,
+          "avg_R": -0.0427,
+          "avg_R_before_costs": 0.0637,
+          "avg_R_double_costs": -0.1491,
+          "pf": 0.9,
+          "t": -0.68,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "QQQ": {
+          "trades": 358,
+          "win_pct": 41.6,
+          "avg_R": -0.124,
+          "avg_R_before_costs": 0.0547,
+          "avg_R_double_costs": -0.3028,
+          "pf": 0.74,
+          "t": -2.39,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "SQQQ": {
+          "trades": 324,
+          "win_pct": 42.6,
+          "avg_R": -0.0115,
+          "avg_R_before_costs": 0.0296,
+          "avg_R_double_costs": -0.0526,
+          "pf": 0.97,
+          "t": -0.2,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "TSLA": {
+          "trades": 258,
+          "win_pct": 44.2,
+          "avg_R": 0.053,
+          "avg_R_before_costs": 0.1028,
+          "avg_R_double_costs": 0.0031,
+          "pf": 1.14,
+          "t": 0.85,
+          "verdict": "DOES NOT HOLD UP"
+        }
+      },
+      "by_year": {
+        "2021": {
+          "trades": 386,
+          "win_pct": 44.0,
+          "avg_R": -0.0221,
+          "avg_R_before_costs": 0.092,
+          "avg_R_double_costs": -0.1362,
+          "pf": 0.95,
+          "t": -0.43
+        },
+        "2022": {
+          "trades": 405,
+          "win_pct": 44.7,
+          "avg_R": -0.0401,
+          "avg_R_before_costs": 0.0422,
+          "avg_R_double_costs": -0.1223,
+          "pf": 0.9,
+          "t": -0.85
+        },
+        "2023": {
+          "trades": 442,
+          "win_pct": 42.5,
+          "avg_R": -0.0603,
+          "avg_R_before_costs": 0.0494,
+          "avg_R_double_costs": -0.17,
+          "pf": 0.87,
+          "t": -1.27
+        },
+        "2024": {
+          "trades": 496,
+          "win_pct": 39.9,
+          "avg_R": -0.1088,
+          "avg_R_before_costs": 0.0067,
+          "avg_R_double_costs": -0.2244,
+          "pf": 0.78,
+          "t": -2.3
+        },
+        "2025": {
+          "trades": 449,
+          "win_pct": 40.1,
+          "avg_R": -0.0824,
+          "avg_R_before_costs": 0.028,
+          "avg_R_double_costs": -0.1928,
+          "pf": 0.83,
+          "t": -1.69
+        },
+        "2026": {
+          "trades": 330,
+          "win_pct": 44.2,
+          "avg_R": -0.0384,
+          "avg_R_before_costs": 0.0484,
+          "avg_R_double_costs": -0.1253,
+          "pf": 0.91,
+          "t": -0.73
+        }
+      },
+      "verdict": "DOES NOT HOLD UP"
+    },
+    "NHV3": {
+      "family": "breakout",
+      "note": "new day high on 3x volume after 10:30 CT; stop 30-min low",
+      "lookahead": "PASS",
+      "all": {
+        "trades": 1268,
+        "win_pct": 41.8,
+        "avg_R": -0.0808,
+        "avg_R_before_costs": 0.026,
+        "avg_R_double_costs": -0.1876,
+        "pf": 0.82,
+        "t": -2.93
+      },
+      "dev": {
+        "trades": 627,
+        "win_pct": 41.5,
+        "avg_R": -0.0707,
+        "avg_R_before_costs": 0.0294,
+        "avg_R_double_costs": -0.1709,
+        "pf": 0.84,
+        "t": -1.81
+      },
+      "test": {
+        "trades": 641,
+        "win_pct": 42.1,
+        "avg_R": -0.0906,
+        "avg_R_before_costs": 0.0227,
+        "avg_R_double_costs": -0.2039,
+        "pf": 0.8,
+        "t": -2.33
+      },
+      "account": {
+        "trades": 1036,
+        "net_usd": -12746.0,
+        "max_drawdown_usd": 16788.0,
+        "days_traded_pct": 54.4
+      },
+      "by_symbol": {
+        "AAPL": {
+          "trades": 69,
+          "win_pct": 44.9,
+          "avg_R": -0.1216,
+          "avg_R_before_costs": -0.0219,
+          "avg_R_double_costs": -0.2213,
+          "pf": 0.75,
+          "t": -1.02,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "ASTS": {
+          "trades": 74,
+          "win_pct": 51.4,
+          "avg_R": 0.0434,
+          "avg_R_before_costs": 0.1095,
+          "avg_R_double_costs": -0.0227,
+          "pf": 1.11,
+          "t": 0.37,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "EWZ": {
+          "trades": 196,
+          "win_pct": 39.3,
+          "avg_R": -0.0915,
+          "avg_R_before_costs": 0.0786,
+          "avg_R_double_costs": -0.2616,
+          "pf": 0.79,
+          "t": -1.32,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "IREN": {
+          "trades": 64,
+          "win_pct": 37.5,
+          "avg_R": -0.2069,
+          "avg_R_before_costs": -0.0974,
+          "avg_R_double_costs": -0.3164,
+          "pf": 0.62,
+          "t": -1.65,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "MARA": {
+          "trades": 146,
+          "win_pct": 41.8,
+          "avg_R": -0.1041,
+          "avg_R_before_costs": -0.0188,
+          "avg_R_double_costs": -0.1894,
+          "pf": 0.78,
+          "t": -1.29,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NFLX": {
+          "trades": 124,
+          "win_pct": 39.5,
+          "avg_R": -0.082,
+          "avg_R_before_costs": 0.0279,
+          "avg_R_double_costs": -0.192,
+          "pf": 0.82,
+          "t": -0.88,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NVDA": {
+          "trades": 88,
+          "win_pct": 44.3,
+          "avg_R": -0.0046,
+          "avg_R_before_costs": 0.0963,
+          "avg_R_double_costs": -0.1056,
+          "pf": 0.99,
+          "t": -0.05,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "QQQ": {
+          "trades": 196,
+          "win_pct": 40.8,
+          "avg_R": -0.1353,
+          "avg_R_before_costs": 0.0438,
+          "avg_R_double_costs": -0.3145,
+          "pf": 0.71,
+          "t": -1.97,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "SQQQ": {
+          "trades": 201,
+          "win_pct": 41.3,
+          "avg_R": -0.0496,
+          "avg_R_before_costs": -0.0079,
+          "avg_R_double_costs": -0.0913,
+          "pf": 0.89,
+          "t": -0.69,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "TSLA": {
+          "trades": 110,
+          "win_pct": 43.6,
+          "avg_R": -0.0345,
+          "avg_R_before_costs": 0.0098,
+          "avg_R_double_costs": -0.0787,
+          "pf": 0.91,
+          "t": -0.39,
+          "verdict": "DOES NOT HOLD UP"
+        }
+      },
+      "by_year": {
+        "2021": {
+          "trades": 223,
+          "win_pct": 42.2,
+          "avg_R": -0.0626,
+          "avg_R_before_costs": 0.0447,
+          "avg_R_double_costs": -0.17,
+          "pf": 0.86,
+          "t": -0.92
+        },
+        "2022": {
+          "trades": 178,
+          "win_pct": 44.9,
+          "avg_R": -0.0694,
+          "avg_R_before_costs": 0.0111,
+          "avg_R_double_costs": -0.1498,
+          "pf": 0.83,
+          "t": -1.01
+        },
+        "2023": {
+          "trades": 226,
+          "win_pct": 38.1,
+          "avg_R": -0.0798,
+          "avg_R_before_costs": 0.0288,
+          "avg_R_double_costs": -0.1885,
+          "pf": 0.82,
+          "t": -1.2
+        },
+        "2024": {
+          "trades": 269,
+          "win_pct": 41.6,
+          "avg_R": -0.1005,
+          "avg_R_before_costs": 0.0167,
+          "avg_R_double_costs": -0.2177,
+          "pf": 0.79,
+          "t": -1.63
+        },
+        "2025": {
+          "trades": 217,
+          "win_pct": 38.2,
+          "avg_R": -0.1457,
+          "avg_R_before_costs": -0.0216,
+          "avg_R_double_costs": -0.2698,
+          "pf": 0.71,
+          "t": -2.16
+        },
+        "2026": {
+          "trades": 155,
+          "win_pct": 48.4,
+          "avg_R": 0.0037,
+          "avg_R_before_costs": 0.0952,
+          "avg_R_double_costs": -0.0877,
+          "pf": 1.01,
+          "t": 0.05
+        }
+      },
+      "verdict": "DOES NOT HOLD UP"
+    },
+    "GAPGO2": {
+      "family": "momentum",
+      "note": "gap >= 2%, close above 15-min high; stop day low",
+      "lookahead": "PASS",
+      "all": {
+        "trades": 949,
+        "win_pct": 45.3,
+        "avg_R": 0.0274,
+        "avg_R_before_costs": 0.0593,
+        "avg_R_double_costs": -0.0045,
+        "pf": 1.08,
+        "t": 0.92
+      },
+      "dev": {
+        "trades": 418,
+        "win_pct": 45.2,
+        "avg_R": 0.0334,
+        "avg_R_before_costs": 0.0685,
+        "avg_R_double_costs": -0.0017,
+        "pf": 1.09,
+        "t": 0.71
+      },
+      "test": {
+        "trades": 531,
+        "win_pct": 45.4,
+        "avg_R": 0.0227,
+        "avg_R_before_costs": 0.052,
+        "avg_R_double_costs": -0.0067,
+        "pf": 1.07,
+        "t": 0.59
+      },
+      "account": {
+        "trades": 919,
+        "net_usd": 6713.0,
+        "max_drawdown_usd": 6396.0,
+        "days_traded_pct": 43.6
+      },
+      "by_symbol": {
+        "AAPL": {
+          "trades": 19,
+          "win_pct": 36.8,
+          "avg_R": 0.033,
+          "avg_R_before_costs": 0.0608,
+          "avg_R_double_costs": 0.0053,
+          "pf": 1.12,
+          "t": 0.18,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "ASTS": {
+          "trades": 109,
+          "win_pct": 48.6,
+          "avg_R": 0.1048,
+          "avg_R_before_costs": 0.1334,
+          "avg_R_double_costs": 0.0762,
+          "pf": 1.36,
+          "t": 1.24,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "EWZ": {
+          "trades": 47,
+          "win_pct": 36.2,
+          "avg_R": -0.2419,
+          "avg_R_before_costs": -0.1561,
+          "avg_R_double_costs": -0.3277,
+          "pf": 0.54,
+          "t": -1.74,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "IREN": {
+          "trades": 123,
+          "win_pct": 44.7,
+          "avg_R": -0.0191,
+          "avg_R_before_costs": 0.0179,
+          "avg_R_double_costs": -0.056,
+          "pf": 0.94,
+          "t": -0.25,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "MARA": {
+          "trades": 222,
+          "win_pct": 46.4,
+          "avg_R": 0.0681,
+          "avg_R_before_costs": 0.1002,
+          "avg_R_double_costs": 0.0361,
+          "pf": 1.19,
+          "t": 1.06,
+          "verdict": "PROMISING"
+        },
+        "NFLX": {
+          "trades": 35,
+          "win_pct": 45.7,
+          "avg_R": -0.0514,
+          "avg_R_before_costs": -0.0236,
+          "avg_R_double_costs": -0.0792,
+          "pf": 0.84,
+          "t": -0.41,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NVDA": {
+          "trades": 103,
+          "win_pct": 42.7,
+          "avg_R": -0.0221,
+          "avg_R_before_costs": 0.0123,
+          "avg_R_double_costs": -0.0565,
+          "pf": 0.94,
+          "t": -0.26,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "QQQ": {
+          "trades": 18,
+          "win_pct": 50.0,
+          "avg_R": 0.0434,
+          "avg_R_before_costs": 0.1002,
+          "avg_R_double_costs": -0.0133,
+          "pf": 1.19,
+          "t": 0.27,
+          "verdict": "PROMISING"
+        },
+        "SQQQ": {
+          "trades": 168,
+          "win_pct": 44.6,
+          "avg_R": 0.0765,
+          "avg_R_before_costs": 0.0973,
+          "avg_R_double_costs": 0.0557,
+          "pf": 1.19,
+          "t": 0.95,
+          "verdict": "PROMISING"
+        },
+        "TSLA": {
+          "trades": 105,
+          "win_pct": 48.6,
+          "avg_R": 0.0284,
+          "avg_R_before_costs": 0.0463,
+          "avg_R_double_costs": 0.0106,
+          "pf": 1.08,
+          "t": 0.33,
+          "verdict": "PROMISING"
+        }
+      },
+      "by_year": {
+        "2021": {
+          "trades": 112,
+          "win_pct": 44.6,
+          "avg_R": 0.1086,
+          "avg_R_before_costs": 0.1378,
+          "avg_R_double_costs": 0.0795,
+          "pf": 1.31,
+          "t": 1.16
+        },
+        "2022": {
+          "trades": 182,
+          "win_pct": 47.8,
+          "avg_R": 0.0658,
+          "avg_R_before_costs": 0.0996,
+          "avg_R_double_costs": 0.032,
+          "pf": 1.18,
+          "t": 0.93
+        },
+        "2023": {
+          "trades": 124,
+          "win_pct": 41.9,
+          "avg_R": -0.0821,
+          "avg_R_before_costs": -0.0397,
+          "avg_R_double_costs": -0.1244,
+          "pf": 0.81,
+          "t": -0.99
+        },
+        "2024": {
+          "trades": 182,
+          "win_pct": 50.0,
+          "avg_R": 0.0902,
+          "avg_R_before_costs": 0.1258,
+          "avg_R_double_costs": 0.0546,
+          "pf": 1.26,
+          "t": 1.27
+        },
+        "2025": {
+          "trades": 185,
+          "win_pct": 41.6,
+          "avg_R": -0.0506,
+          "avg_R_before_costs": -0.0228,
+          "avg_R_double_costs": -0.0783,
+          "pf": 0.86,
+          "t": -0.82
+        },
+        "2026": {
+          "trades": 164,
+          "win_pct": 44.5,
+          "avg_R": 0.0303,
+          "avg_R_before_costs": 0.0545,
+          "avg_R_double_costs": 0.0062,
+          "pf": 1.09,
+          "t": 0.45
+        }
+      },
+      "verdict": "PROMISING"
+    },
+    "GAPGO4": {
+      "family": "momentum",
+      "note": "gap >= 4%, close above 15-min high; stop day low",
+      "lookahead": "PASS",
+      "all": {
+        "trades": 323,
+        "win_pct": 48.0,
+        "avg_R": 0.0975,
+        "avg_R_before_costs": 0.1253,
+        "avg_R_double_costs": 0.0697,
+        "pf": 1.29,
+        "t": 1.88
+      },
+      "dev": {
+        "trades": 147,
+        "win_pct": 48.3,
+        "avg_R": 0.1304,
+        "avg_R_before_costs": 0.1576,
+        "avg_R_double_costs": 0.1032,
+        "pf": 1.4,
+        "t": 1.68
+      },
+      "test": {
+        "trades": 176,
+        "win_pct": 47.7,
+        "avg_R": 0.07,
+        "avg_R_before_costs": 0.0984,
+        "avg_R_double_costs": 0.0417,
+        "pf": 1.21,
+        "t": 1.0
+      },
+      "account": {
+        "trades": 322,
+        "net_usd": 7747.0,
+        "max_drawdown_usd": 5222.0,
+        "days_traded_pct": 18.5
+      },
+      "by_symbol": {
+        "AAPL": {
+          "trades": 2,
+          "win_pct": 100.0,
+          "avg_R": 0.9128,
+          "avg_R_before_costs": 0.9324,
+          "avg_R_double_costs": 0.8932,
+          "pf": null,
+          "t": null,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "ASTS": {
+          "trades": 41,
+          "win_pct": 46.3,
+          "avg_R": 0.1963,
+          "avg_R_before_costs": 0.2277,
+          "avg_R_double_costs": 0.1649,
+          "pf": 1.71,
+          "t": 1.29,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "EWZ": {
+          "trades": 4,
+          "win_pct": 25.0,
+          "avg_R": -0.3055,
+          "avg_R_before_costs": -0.2198,
+          "avg_R_double_costs": -0.3912,
+          "pf": 0.61,
+          "t": -0.41,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "IREN": {
+          "trades": 54,
+          "win_pct": 44.4,
+          "avg_R": -0.1319,
+          "avg_R_before_costs": -0.0976,
+          "avg_R_double_costs": -0.1662,
+          "pf": 0.64,
+          "t": -1.33,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "MARA": {
+          "trades": 107,
+          "win_pct": 50.5,
+          "avg_R": 0.137,
+          "avg_R_before_costs": 0.1667,
+          "avg_R_double_costs": 0.1073,
+          "pf": 1.42,
+          "t": 1.51,
+          "verdict": "PROMISING"
+        },
+        "NFLX": {
+          "trades": 12,
+          "win_pct": 58.3,
+          "avg_R": -0.0119,
+          "avg_R_before_costs": 0.0126,
+          "avg_R_double_costs": -0.0364,
+          "pf": 0.95,
+          "t": -0.07,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NVDA": {
+          "trades": 15,
+          "win_pct": 40.0,
+          "avg_R": -0.1197,
+          "avg_R_before_costs": -0.0939,
+          "avg_R_double_costs": -0.1456,
+          "pf": 0.7,
+          "t": -0.55,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "QQQ": {
+          "trades": 2,
+          "win_pct": 50.0,
+          "avg_R": 0.2281,
+          "avg_R_before_costs": 0.2511,
+          "avg_R_double_costs": 0.2052,
+          "pf": 1.97,
+          "t": null,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "SQQQ": {
+          "trades": 61,
+          "win_pct": 52.5,
+          "avg_R": 0.2558,
+          "avg_R_before_costs": 0.2754,
+          "avg_R_double_costs": 0.2362,
+          "pf": 1.81,
+          "t": 1.91,
+          "verdict": "PROMISING"
+        },
+        "TSLA": {
+          "trades": 25,
+          "win_pct": 36.0,
+          "avg_R": 0.0473,
+          "avg_R_before_costs": 0.0617,
+          "avg_R_double_costs": 0.0329,
+          "pf": 1.13,
+          "t": 0.24,
+          "verdict": "DOES NOT HOLD UP"
+        }
+      },
+      "by_year": {
+        "2021": {
+          "trades": 41,
+          "win_pct": 46.3,
+          "avg_R": 0.1606,
+          "avg_R_before_costs": 0.1775,
+          "avg_R_double_costs": 0.1437,
+          "pf": 1.54,
+          "t": 1.12
+        },
+        "2022": {
+          "trades": 68,
+          "win_pct": 52.9,
+          "avg_R": 0.2253,
+          "avg_R_before_costs": 0.2521,
+          "avg_R_double_costs": 0.1984,
+          "pf": 1.84,
+          "t": 2.0
+        },
+        "2023": {
+          "trades": 38,
+          "win_pct": 42.1,
+          "avg_R": -0.0721,
+          "avg_R_before_costs": -0.0332,
+          "avg_R_double_costs": -0.111,
+          "pf": 0.84,
+          "t": -0.46
+        },
+        "2024": {
+          "trades": 63,
+          "win_pct": 57.1,
+          "avg_R": 0.2799,
+          "avg_R_before_costs": 0.3121,
+          "avg_R_double_costs": 0.2476,
+          "pf": 1.94,
+          "t": 2.22
+        },
+        "2025": {
+          "trades": 57,
+          "win_pct": 33.3,
+          "avg_R": -0.2179,
+          "avg_R_before_costs": -0.1909,
+          "avg_R_double_costs": -0.2449,
+          "pf": 0.51,
+          "t": -2.04
+        },
+        "2026": {
+          "trades": 56,
+          "win_pct": 51.8,
+          "avg_R": 0.1271,
+          "avg_R_before_costs": 0.1524,
+          "avg_R_double_costs": 0.1018,
+          "pf": 1.45,
+          "t": 1.07
+        }
+      },
+      "verdict": "PROMISING"
+    },
+    "TREND25": {
+      "family": "momentum",
+      "note": "after 09:55 CT, above open and VWAP, top quarter of range; stop VWAP",
+      "lookahead": "PASS",
+      "all": {
+        "trades": 7620,
+        "win_pct": 38.7,
+        "avg_R": -0.0866,
+        "avg_R_before_costs": 0.0471,
+        "avg_R_double_costs": -0.2204,
+        "pf": 0.84,
+        "t": -6.31
+      },
+      "dev": {
+        "trades": 3535,
+        "win_pct": 39.9,
+        "avg_R": -0.0488,
+        "avg_R_before_costs": 0.0814,
+        "avg_R_double_costs": -0.1791,
+        "pf": 0.91,
+        "t": -2.47
+      },
+      "test": {
+        "trades": 4085,
+        "win_pct": 37.6,
+        "avg_R": -0.1194,
+        "avg_R_before_costs": 0.0173,
+        "avg_R_double_costs": -0.2561,
+        "pf": 0.78,
+        "t": -6.26
+      },
+      "account": {
+        "trades": 3361,
+        "net_usd": -35858.0,
+        "max_drawdown_usd": 40004.0,
+        "days_traded_pct": 99.9
+      },
+      "by_symbol": {
+        "AAPL": {
+          "trades": 864,
+          "win_pct": 37.5,
+          "avg_R": -0.125,
+          "avg_R_before_costs": 0.0078,
+          "avg_R_double_costs": -0.2578,
+          "pf": 0.77,
+          "t": -3.35,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "ASTS": {
+          "trades": 409,
+          "win_pct": 36.4,
+          "avg_R": -0.1229,
+          "avg_R_before_costs": 0.0332,
+          "avg_R_double_costs": -0.279,
+          "pf": 0.79,
+          "t": -1.38,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "EWZ": {
+          "trades": 899,
+          "win_pct": 34.6,
+          "avg_R": -0.2658,
+          "avg_R_before_costs": -0.0139,
+          "avg_R_double_costs": -0.5177,
+          "pf": 0.59,
+          "t": -6.65,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "IREN": {
+          "trades": 390,
+          "win_pct": 38.2,
+          "avg_R": -0.1286,
+          "avg_R_before_costs": -0.0169,
+          "avg_R_double_costs": -0.2403,
+          "pf": 0.76,
+          "t": -2.32,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "MARA": {
+          "trades": 830,
+          "win_pct": 40.5,
+          "avg_R": -0.0029,
+          "avg_R_before_costs": 0.1038,
+          "avg_R_double_costs": -0.1096,
+          "pf": 0.99,
+          "t": -0.07,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NFLX": {
+          "trades": 756,
+          "win_pct": 39.9,
+          "avg_R": -0.0662,
+          "avg_R_before_costs": 0.0452,
+          "avg_R_double_costs": -0.1776,
+          "pf": 0.87,
+          "t": -1.59,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NVDA": {
+          "trades": 856,
+          "win_pct": 40.9,
+          "avg_R": -0.075,
+          "avg_R_before_costs": 0.0425,
+          "avg_R_double_costs": -0.1925,
+          "pf": 0.85,
+          "t": -2.02,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "QQQ": {
+          "trades": 947,
+          "win_pct": 41.7,
+          "avg_R": -0.0477,
+          "avg_R_before_costs": 0.1577,
+          "avg_R_double_costs": -0.2531,
+          "pf": 0.91,
+          "t": -1.2,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "SQQQ": {
+          "trades": 855,
+          "win_pct": 35.9,
+          "avg_R": -0.0604,
+          "avg_R_before_costs": 0.0022,
+          "avg_R_double_costs": -0.1231,
+          "pf": 0.89,
+          "t": -1.47,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "TSLA": {
+          "trades": 814,
+          "win_pct": 39.9,
+          "avg_R": 0.0007,
+          "avg_R_before_costs": 0.0609,
+          "avg_R_double_costs": -0.0595,
+          "pf": 1.0,
+          "t": 0.02,
+          "verdict": "DOES NOT HOLD UP"
+        }
+      },
+      "by_year": {
+        "2021": {
+          "trades": 1101,
+          "win_pct": 40.7,
+          "avg_R": -0.0414,
+          "avg_R_before_costs": 0.1022,
+          "avg_R_double_costs": -0.1851,
+          "pf": 0.92,
+          "t": -1.18
+        },
+        "2022": {
+          "trades": 1207,
+          "win_pct": 38.4,
+          "avg_R": -0.0582,
+          "avg_R_before_costs": 0.0472,
+          "avg_R_double_costs": -0.1635,
+          "pf": 0.89,
+          "t": -1.7
+        },
+        "2023": {
+          "trades": 1227,
+          "win_pct": 40.8,
+          "avg_R": -0.0462,
+          "avg_R_before_costs": 0.0966,
+          "avg_R_double_costs": -0.1889,
+          "pf": 0.91,
+          "t": -1.38
+        },
+        "2024": {
+          "trades": 1411,
+          "win_pct": 38.7,
+          "avg_R": -0.1185,
+          "avg_R_before_costs": 0.0488,
+          "avg_R_double_costs": -0.2858,
+          "pf": 0.8,
+          "t": -3.16
+        },
+        "2025": {
+          "trades": 1431,
+          "win_pct": 37.7,
+          "avg_R": -0.1188,
+          "avg_R_before_costs": 0.0154,
+          "avg_R_double_costs": -0.2529,
+          "pf": 0.78,
+          "t": -3.98
+        },
+        "2026": {
+          "trades": 1243,
+          "win_pct": 36.3,
+          "avg_R": -0.1211,
+          "avg_R_before_costs": -0.0162,
+          "avg_R_double_costs": -0.226,
+          "pf": 0.77,
+          "t": -3.95
+        }
+      },
+      "verdict": "DOES NOT HOLD UP"
+    },
+    "TREND10": {
+      "family": "momentum",
+      "note": "after 09:55 CT, above open and VWAP, top tenth of range; stop VWAP",
+      "lookahead": "PASS",
+      "all": {
+        "trades": 6441,
+        "win_pct": 40.9,
+        "avg_R": -0.0448,
+        "avg_R_before_costs": 0.0505,
+        "avg_R_double_costs": -0.1402,
+        "pf": 0.91,
+        "t": -3.22
+      },
+      "dev": {
+        "trades": 3007,
+        "win_pct": 43.0,
+        "avg_R": 0.0005,
+        "avg_R_before_costs": 0.0907,
+        "avg_R_double_costs": -0.0897,
+        "pf": 1.0,
+        "t": 0.02
+      },
+      "test": {
+        "trades": 3434,
+        "win_pct": 39.1,
+        "avg_R": -0.0845,
+        "avg_R_before_costs": 0.0154,
+        "avg_R_double_costs": -0.1844,
+        "pf": 0.83,
+        "t": -4.31
+      },
+      "account": {
+        "trades": 3199,
+        "net_usd": -24860.0,
+        "max_drawdown_usd": 37728.0,
+        "days_traded_pct": 99.4
+      },
+      "by_symbol": {
+        "AAPL": {
+          "trades": 721,
+          "win_pct": 41.7,
+          "avg_R": -0.0339,
+          "avg_R_before_costs": 0.0585,
+          "avg_R_double_costs": -0.1264,
+          "pf": 0.93,
+          "t": -0.87,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "ASTS": {
+          "trades": 346,
+          "win_pct": 37.9,
+          "avg_R": -0.1291,
+          "avg_R_before_costs": 0.0131,
+          "avg_R_double_costs": -0.2713,
+          "pf": 0.77,
+          "t": -1.31,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "EWZ": {
+          "trades": 769,
+          "win_pct": 36.4,
+          "avg_R": -0.1735,
+          "avg_R_before_costs": -0.0022,
+          "avg_R_double_costs": -0.3447,
+          "pf": 0.69,
+          "t": -4.37,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "IREN": {
+          "trades": 324,
+          "win_pct": 44.1,
+          "avg_R": -0.0502,
+          "avg_R_before_costs": 0.0351,
+          "avg_R_double_costs": -0.1354,
+          "pf": 0.89,
+          "t": -0.89,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "MARA": {
+          "trades": 705,
+          "win_pct": 38.7,
+          "avg_R": -0.0491,
+          "avg_R_before_costs": 0.0256,
+          "avg_R_double_costs": -0.1238,
+          "pf": 0.9,
+          "t": -1.2,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NFLX": {
+          "trades": 637,
+          "win_pct": 41.9,
+          "avg_R": -0.0366,
+          "avg_R_before_costs": 0.0412,
+          "avg_R_double_costs": -0.1145,
+          "pf": 0.92,
+          "t": -0.89,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NVDA": {
+          "trades": 712,
+          "win_pct": 43.3,
+          "avg_R": 0.016,
+          "avg_R_before_costs": 0.0986,
+          "avg_R_double_costs": -0.0665,
+          "pf": 1.04,
+          "t": 0.42,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "QQQ": {
+          "trades": 840,
+          "win_pct": 42.6,
+          "avg_R": -0.0395,
+          "avg_R_before_costs": 0.1018,
+          "avg_R_double_costs": -0.1809,
+          "pf": 0.92,
+          "t": -1.04,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "SQQQ": {
+          "trades": 724,
+          "win_pct": 38.1,
+          "avg_R": -0.0495,
+          "avg_R_before_costs": -0.0062,
+          "avg_R_double_costs": -0.0927,
+          "pf": 0.9,
+          "t": -1.23,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "TSLA": {
+          "trades": 663,
+          "win_pct": 44.9,
+          "avg_R": 0.0688,
+          "avg_R_before_costs": 0.1111,
+          "avg_R_double_costs": 0.0265,
+          "pf": 1.18,
+          "t": 1.73,
+          "verdict": "PROMISING"
+        }
+      },
+      "by_year": {
+        "2021": {
+          "trades": 942,
+          "win_pct": 44.2,
+          "avg_R": 0.0039,
+          "avg_R_before_costs": 0.1028,
+          "avg_R_double_costs": -0.095,
+          "pf": 1.01,
+          "t": 0.11
+        },
+        "2022": {
+          "trades": 1001,
+          "win_pct": 42.5,
+          "avg_R": 0.0119,
+          "avg_R_before_costs": 0.0872,
+          "avg_R_double_costs": -0.0634,
+          "pf": 1.03,
+          "t": 0.35
+        },
+        "2023": {
+          "trades": 1064,
+          "win_pct": 42.5,
+          "avg_R": -0.0133,
+          "avg_R_before_costs": 0.0832,
+          "avg_R_double_costs": -0.1099,
+          "pf": 0.97,
+          "t": -0.4
+        },
+        "2024": {
+          "trades": 1209,
+          "win_pct": 38.9,
+          "avg_R": -0.1127,
+          "avg_R_before_costs": 0.0128,
+          "avg_R_double_costs": -0.2381,
+          "pf": 0.78,
+          "t": -2.96
+        },
+        "2025": {
+          "trades": 1184,
+          "win_pct": 41.4,
+          "avg_R": -0.0319,
+          "avg_R_before_costs": 0.0635,
+          "avg_R_double_costs": -0.1273,
+          "pf": 0.93,
+          "t": -1.03
+        },
+        "2026": {
+          "trades": 1041,
+          "win_pct": 36.7,
+          "avg_R": -0.1116,
+          "avg_R_before_costs": -0.0363,
+          "avg_R_double_costs": -0.1869,
+          "pf": 0.77,
+          "t": -3.57
+        }
+      },
+      "verdict": "DOES NOT HOLD UP"
+    },
+    "VWAPF50": {
+      "family": "mean reversion",
+      "note": "0.5 ATR under VWAP, up bar; stop day low - 0.1 ATR",
+      "lookahead": "PASS",
+      "all": {
+        "trades": 1042,
+        "win_pct": 36.9,
+        "avg_R": -0.0771,
+        "avg_R_before_costs": 0.0305,
+        "avg_R_double_costs": -0.1846,
+        "pf": 0.86,
+        "t": -2.18
+      },
+      "dev": {
+        "trades": 488,
+        "win_pct": 32.0,
+        "avg_R": -0.1626,
+        "avg_R_before_costs": -0.0534,
+        "avg_R_double_costs": -0.2718,
+        "pf": 0.71,
+        "t": -3.3
+      },
+      "test": {
+        "trades": 554,
+        "win_pct": 41.2,
+        "avg_R": -0.0017,
+        "avg_R_before_costs": 0.1044,
+        "avg_R_double_costs": -0.1078,
+        "pf": 1.0,
+        "t": -0.03
+      },
+      "account": {
+        "trades": 847,
+        "net_usd": -8088.0,
+        "max_drawdown_usd": 15360.0,
+        "days_traded_pct": 39.5
+      },
+      "by_symbol": {
+        "AAPL": {
+          "trades": 113,
+          "win_pct": 38.1,
+          "avg_R": -0.0179,
+          "avg_R_before_costs": 0.098,
+          "avg_R_double_costs": -0.1338,
+          "pf": 0.96,
+          "t": -0.17,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "ASTS": {
+          "trades": 50,
+          "win_pct": 44.0,
+          "avg_R": 0.1403,
+          "avg_R_before_costs": 0.206,
+          "avg_R_double_costs": 0.0745,
+          "pf": 1.31,
+          "t": 0.79,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "EWZ": {
+          "trades": 99,
+          "win_pct": 37.4,
+          "avg_R": -0.1496,
+          "avg_R_before_costs": 0.0421,
+          "avg_R_double_costs": -0.3412,
+          "pf": 0.72,
+          "t": -1.37,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "IREN": {
+          "trades": 50,
+          "win_pct": 42.0,
+          "avg_R": 0.0401,
+          "avg_R_before_costs": 0.1354,
+          "avg_R_double_costs": -0.0552,
+          "pf": 1.08,
+          "t": 0.24,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "MARA": {
+          "trades": 128,
+          "win_pct": 35.2,
+          "avg_R": -0.1806,
+          "avg_R_before_costs": -0.0735,
+          "avg_R_double_costs": -0.2877,
+          "pf": 0.7,
+          "t": -1.81,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NFLX": {
+          "trades": 105,
+          "win_pct": 34.3,
+          "avg_R": -0.1377,
+          "avg_R_before_costs": -0.0221,
+          "avg_R_double_costs": -0.2533,
+          "pf": 0.76,
+          "t": -1.2,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NVDA": {
+          "trades": 113,
+          "win_pct": 39.8,
+          "avg_R": 0.0461,
+          "avg_R_before_costs": 0.1314,
+          "avg_R_double_costs": -0.0393,
+          "pf": 1.11,
+          "t": 0.44,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "QQQ": {
+          "trades": 147,
+          "win_pct": 33.3,
+          "avg_R": -0.2253,
+          "avg_R_before_costs": -0.072,
+          "avg_R_double_costs": -0.3785,
+          "pf": 0.63,
+          "t": -2.48,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "SQQQ": {
+          "trades": 109,
+          "win_pct": 33.0,
+          "avg_R": -0.107,
+          "avg_R_before_costs": -0.0443,
+          "avg_R_double_costs": -0.1697,
+          "pf": 0.81,
+          "t": -0.97,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "TSLA": {
+          "trades": 128,
+          "win_pct": 39.1,
+          "avg_R": 0.0364,
+          "avg_R_before_costs": 0.0916,
+          "avg_R_double_costs": -0.0188,
+          "pf": 1.08,
+          "t": 0.35,
+          "verdict": "DOES NOT HOLD UP"
+        }
+      },
+      "by_year": {
+        "2021": {
+          "trades": 167,
+          "win_pct": 35.3,
+          "avg_R": -0.1033,
+          "avg_R_before_costs": 0.01,
+          "avg_R_double_costs": -0.2167,
+          "pf": 0.8,
+          "t": -1.23
+        },
+        "2022": {
+          "trades": 150,
+          "win_pct": 26.0,
+          "avg_R": -0.2716,
+          "avg_R_before_costs": -0.1836,
+          "avg_R_double_costs": -0.3596,
+          "pf": 0.55,
+          "t": -3.16
+        },
+        "2023": {
+          "trades": 171,
+          "win_pct": 33.9,
+          "avg_R": -0.125,
+          "avg_R_before_costs": -0.0012,
+          "avg_R_double_costs": -0.2487,
+          "pf": 0.77,
+          "t": -1.45
+        },
+        "2024": {
+          "trades": 188,
+          "win_pct": 40.4,
+          "avg_R": -0.0468,
+          "avg_R_before_costs": 0.0677,
+          "avg_R_double_costs": -0.1613,
+          "pf": 0.91,
+          "t": -0.54
+        },
+        "2025": {
+          "trades": 201,
+          "win_pct": 43.3,
+          "avg_R": -0.0291,
+          "avg_R_before_costs": 0.0728,
+          "avg_R_double_costs": -0.131,
+          "pf": 0.94,
+          "t": -0.35
+        },
+        "2026": {
+          "trades": 165,
+          "win_pct": 39.4,
+          "avg_R": 0.0831,
+          "avg_R_before_costs": 0.1846,
+          "avg_R_double_costs": -0.0184,
+          "pf": 1.17,
+          "t": 0.88
+        }
+      },
+      "verdict": "DOES NOT HOLD UP"
+    },
+    "VWAPF75": {
+      "family": "mean reversion",
+      "note": "0.75 ATR under VWAP, up bar; stop day low - 0.1 ATR",
+      "lookahead": "PASS",
+      "all": {
+        "trades": 205,
+        "win_pct": 33.2,
+        "avg_R": -0.1961,
+        "avg_R_before_costs": -0.095,
+        "avg_R_double_costs": -0.2971,
+        "pf": 0.66,
+        "t": -2.58
+      },
+      "dev": {
+        "trades": 78,
+        "win_pct": 34.6,
+        "avg_R": -0.1017,
+        "avg_R_before_costs": 0.0061,
+        "avg_R_double_costs": -0.2096,
+        "pf": 0.79,
+        "t": -0.86
+      },
+      "test": {
+        "trades": 127,
+        "win_pct": 32.3,
+        "avg_R": -0.254,
+        "avg_R_before_costs": -0.1571,
+        "avg_R_double_costs": -0.3509,
+        "pf": 0.6,
+        "t": -2.57
+      },
+      "account": {
+        "trades": 186,
+        "net_usd": -5269.0,
+        "max_drawdown_usd": 6440.0,
+        "days_traded_pct": 10.2
+      },
+      "by_symbol": {
+        "AAPL": {
+          "trades": 25,
+          "win_pct": 40.0,
+          "avg_R": -0.1204,
+          "avg_R_before_costs": -0.0115,
+          "avg_R_double_costs": -0.2294,
+          "pf": 0.78,
+          "t": -0.54,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "ASTS": {
+          "trades": 12,
+          "win_pct": 25.0,
+          "avg_R": -0.1268,
+          "avg_R_before_costs": -0.0876,
+          "avg_R_double_costs": -0.166,
+          "pf": 0.8,
+          "t": -0.33,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "EWZ": {
+          "trades": 19,
+          "win_pct": 31.6,
+          "avg_R": -0.2456,
+          "avg_R_before_costs": -0.0539,
+          "avg_R_double_costs": -0.4373,
+          "pf": 0.6,
+          "t": -0.94,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "IREN": {
+          "trades": 10,
+          "win_pct": 40.0,
+          "avg_R": -0.0683,
+          "avg_R_before_costs": -0.0069,
+          "avg_R_double_costs": -0.1298,
+          "pf": 0.84,
+          "t": -0.21,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "MARA": {
+          "trades": 26,
+          "win_pct": 53.8,
+          "avg_R": 0.3048,
+          "avg_R_before_costs": 0.4029,
+          "avg_R_double_costs": 0.2067,
+          "pf": 1.82,
+          "t": 1.3,
+          "verdict": "PROMISING"
+        },
+        "NFLX": {
+          "trades": 13,
+          "win_pct": 15.4,
+          "avg_R": -0.5907,
+          "avg_R_before_costs": -0.4782,
+          "avg_R_double_costs": -0.7033,
+          "pf": 0.26,
+          "t": -2.11,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NVDA": {
+          "trades": 23,
+          "win_pct": 34.8,
+          "avg_R": -0.2459,
+          "avg_R_before_costs": -0.1609,
+          "avg_R_double_costs": -0.3309,
+          "pf": 0.53,
+          "t": -1.32,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "QQQ": {
+          "trades": 33,
+          "win_pct": 24.2,
+          "avg_R": -0.4102,
+          "avg_R_before_costs": -0.2569,
+          "avg_R_double_costs": -0.5635,
+          "pf": 0.41,
+          "t": -2.31,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "SQQQ": {
+          "trades": 24,
+          "win_pct": 29.2,
+          "avg_R": -0.2854,
+          "avg_R_before_costs": -0.2354,
+          "avg_R_double_costs": -0.3353,
+          "pf": 0.6,
+          "t": -1.13,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "TSLA": {
+          "trades": 20,
+          "win_pct": 30.0,
+          "avg_R": -0.2259,
+          "avg_R_before_costs": -0.1739,
+          "avg_R_double_costs": -0.2779,
+          "pf": 0.55,
+          "t": -1.11,
+          "verdict": "DOES NOT HOLD UP"
+        }
+      },
+      "by_year": {
+        "2021": {
+          "trades": 31,
+          "win_pct": 35.5,
+          "avg_R": -0.046,
+          "avg_R_before_costs": 0.0748,
+          "avg_R_double_costs": -0.1669,
+          "pf": 0.91,
+          "t": -0.23
+        },
+        "2022": {
+          "trades": 22,
+          "win_pct": 31.8,
+          "avg_R": -0.109,
+          "avg_R_before_costs": -0.0256,
+          "avg_R_double_costs": -0.1924,
+          "pf": 0.78,
+          "t": -0.49
+        },
+        "2023": {
+          "trades": 25,
+          "win_pct": 36.0,
+          "avg_R": -0.1645,
+          "avg_R_before_costs": -0.0512,
+          "avg_R_double_costs": -0.2777,
+          "pf": 0.67,
+          "t": -0.84
+        },
+        "2024": {
+          "trades": 47,
+          "win_pct": 27.7,
+          "avg_R": -0.3678,
+          "avg_R_before_costs": -0.2669,
+          "avg_R_double_costs": -0.4687,
+          "pf": 0.5,
+          "t": -2.22
+        },
+        "2025": {
+          "trades": 53,
+          "win_pct": 37.7,
+          "avg_R": -0.1624,
+          "avg_R_before_costs": -0.0693,
+          "avg_R_double_costs": -0.2556,
+          "pf": 0.69,
+          "t": -1.13
+        },
+        "2026": {
+          "trades": 27,
+          "win_pct": 29.6,
+          "avg_R": -0.2358,
+          "avg_R_before_costs": -0.1385,
+          "avg_R_double_costs": -0.3331,
+          "pf": 0.65,
+          "t": -1.01
+        }
+      },
+      "verdict": "DOES NOT HOLD UP"
+    },
+    "GAPFILL15": {
+      "family": "mean reversion",
+      "note": "gap down >= 1.5%, close above first bar high; stop day low",
+      "lookahead": "PASS",
+      "all": {
+        "trades": 1322,
+        "win_pct": 43.0,
+        "avg_R": 0.0006,
+        "avg_R_before_costs": 0.0485,
+        "avg_R_double_costs": -0.0473,
+        "pf": 1.0,
+        "t": 0.02
+      },
+      "dev": {
+        "trades": 601,
+        "win_pct": 42.9,
+        "avg_R": 0.0036,
+        "avg_R_before_costs": 0.0538,
+        "avg_R_double_costs": -0.0466,
+        "pf": 1.01,
+        "t": 0.09
+      },
+      "test": {
+        "trades": 721,
+        "win_pct": 43.1,
+        "avg_R": -0.002,
+        "avg_R_before_costs": 0.044,
+        "avg_R_double_costs": -0.0479,
+        "pf": 1.0,
+        "t": -0.05
+      },
+      "account": {
+        "trades": 1196,
+        "net_usd": -2501.0,
+        "max_drawdown_usd": 7903.0,
+        "days_traded_pct": 54.4
+      },
+      "by_symbol": {
+        "AAPL": {
+          "trades": 50,
+          "win_pct": 48.0,
+          "avg_R": 0.1492,
+          "avg_R_before_costs": 0.183,
+          "avg_R_double_costs": 0.1154,
+          "pf": 1.51,
+          "t": 1.12,
+          "verdict": "PROMISING"
+        },
+        "ASTS": {
+          "trades": 121,
+          "win_pct": 46.3,
+          "avg_R": -0.0277,
+          "avg_R_before_costs": 0.0323,
+          "avg_R_double_costs": -0.0877,
+          "pf": 0.94,
+          "t": -0.28,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "EWZ": {
+          "trades": 110,
+          "win_pct": 44.5,
+          "avg_R": -0.0325,
+          "avg_R_before_costs": 0.0709,
+          "avg_R_double_costs": -0.136,
+          "pf": 0.94,
+          "t": -0.29,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "IREN": {
+          "trades": 115,
+          "win_pct": 45.2,
+          "avg_R": 0.013,
+          "avg_R_before_costs": 0.0736,
+          "avg_R_double_costs": -0.0477,
+          "pf": 1.03,
+          "t": 0.15,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "MARA": {
+          "trades": 277,
+          "win_pct": 36.8,
+          "avg_R": -0.1442,
+          "avg_R_before_costs": -0.0956,
+          "avg_R_double_costs": -0.1927,
+          "pf": 0.68,
+          "t": -2.62,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NFLX": {
+          "trades": 55,
+          "win_pct": 40.0,
+          "avg_R": -0.0378,
+          "avg_R_before_costs": 0.0013,
+          "avg_R_double_costs": -0.0769,
+          "pf": 0.91,
+          "t": -0.28,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NVDA": {
+          "trades": 140,
+          "win_pct": 46.4,
+          "avg_R": -0.0549,
+          "avg_R_before_costs": -0.0141,
+          "avg_R_double_costs": -0.0958,
+          "pf": 0.86,
+          "t": -0.75,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "QQQ": {
+          "trades": 45,
+          "win_pct": 57.8,
+          "avg_R": 0.3242,
+          "avg_R_before_costs": 0.3892,
+          "avg_R_double_costs": 0.2592,
+          "pf": 1.91,
+          "t": 1.87,
+          "verdict": "PROMISING"
+        },
+        "SQQQ": {
+          "trades": 261,
+          "win_pct": 41.0,
+          "avg_R": 0.0838,
+          "avg_R_before_costs": 0.1167,
+          "avg_R_double_costs": 0.0509,
+          "pf": 1.2,
+          "t": 1.22,
+          "verdict": "PROMISING"
+        },
+        "TSLA": {
+          "trades": 148,
+          "win_pct": 44.6,
+          "avg_R": 0.0811,
+          "avg_R_before_costs": 0.1025,
+          "avg_R_double_costs": 0.0596,
+          "pf": 1.25,
+          "t": 1.1,
+          "verdict": "PROMISING"
+        }
+      },
+      "by_year": {
+        "2021": {
+          "trades": 164,
+          "win_pct": 44.5,
+          "avg_R": -0.0545,
+          "avg_R_before_costs": -0.0143,
+          "avg_R_double_costs": -0.0948,
+          "pf": 0.87,
+          "t": -0.74
+        },
+        "2022": {
+          "trades": 270,
+          "win_pct": 40.4,
+          "avg_R": 0.0225,
+          "avg_R_before_costs": 0.0738,
+          "avg_R_double_costs": -0.0287,
+          "pf": 1.05,
+          "t": 0.33
+        },
+        "2023": {
+          "trades": 167,
+          "win_pct": 45.5,
+          "avg_R": 0.0302,
+          "avg_R_before_costs": 0.0885,
+          "avg_R_double_costs": -0.0282,
+          "pf": 1.07,
+          "t": 0.39
+        },
+        "2024": {
+          "trades": 229,
+          "win_pct": 38.9,
+          "avg_R": -0.0958,
+          "avg_R_before_costs": -0.0348,
+          "avg_R_double_costs": -0.1567,
+          "pf": 0.79,
+          "t": -1.47
+        },
+        "2025": {
+          "trades": 248,
+          "win_pct": 50.0,
+          "avg_R": 0.1139,
+          "avg_R_before_costs": 0.1561,
+          "avg_R_double_costs": 0.0718,
+          "pf": 1.33,
+          "t": 1.8
+        },
+        "2026": {
+          "trades": 244,
+          "win_pct": 40.2,
+          "avg_R": -0.0317,
+          "avg_R_before_costs": 0.0041,
+          "avg_R_double_costs": -0.0674,
+          "pf": 0.92,
+          "t": -0.52
+        }
+      },
+      "verdict": "DOES NOT HOLD UP"
+    },
+    "GAPFILL30": {
+      "family": "mean reversion",
+      "note": "gap down >= 3%, close above first bar high; stop day low",
+      "lookahead": "PASS",
+      "all": {
+        "trades": 534,
+        "win_pct": 42.3,
+        "avg_R": 0.0072,
+        "avg_R_before_costs": 0.0514,
+        "avg_R_double_costs": -0.0371,
+        "pf": 1.02,
+        "t": 0.17
+      },
+      "dev": {
+        "trades": 235,
+        "win_pct": 39.6,
+        "avg_R": 0.014,
+        "avg_R_before_costs": 0.062,
+        "avg_R_double_costs": -0.034,
+        "pf": 1.03,
+        "t": 0.21
+      },
+      "test": {
+        "trades": 299,
+        "win_pct": 44.5,
+        "avg_R": 0.0018,
+        "avg_R_before_costs": 0.043,
+        "avg_R_double_costs": -0.0395,
+        "pf": 1.0,
+        "t": 0.03
+      },
+      "account": {
+        "trades": 516,
+        "net_usd": -1325.0,
+        "max_drawdown_usd": 5052.0,
+        "days_traded_pct": 27.0
+      },
+      "by_symbol": {
+        "AAPL": {
+          "trades": 15,
+          "win_pct": 40.0,
+          "avg_R": 0.0396,
+          "avg_R_before_costs": 0.0632,
+          "avg_R_double_costs": 0.0159,
+          "pf": 1.1,
+          "t": 0.14,
+          "verdict": "PROMISING"
+        },
+        "ASTS": {
+          "trades": 61,
+          "win_pct": 41.0,
+          "avg_R": -0.1372,
+          "avg_R_before_costs": -0.0595,
+          "avg_R_double_costs": -0.2149,
+          "pf": 0.71,
+          "t": -1.03,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "EWZ": {
+          "trades": 17,
+          "win_pct": 47.1,
+          "avg_R": -0.0551,
+          "avg_R_before_costs": 0.0432,
+          "avg_R_double_costs": -0.1534,
+          "pf": 0.91,
+          "t": -0.17,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "IREN": {
+          "trades": 73,
+          "win_pct": 49.3,
+          "avg_R": 0.0468,
+          "avg_R_before_costs": 0.109,
+          "avg_R_double_costs": -0.0153,
+          "pf": 1.14,
+          "t": 0.44,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "MARA": {
+          "trades": 153,
+          "win_pct": 37.9,
+          "avg_R": -0.0961,
+          "avg_R_before_costs": -0.0536,
+          "avg_R_double_costs": -0.1385,
+          "pf": 0.77,
+          "t": -1.3,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NFLX": {
+          "trades": 16,
+          "win_pct": 37.5,
+          "avg_R": 0.0878,
+          "avg_R_before_costs": 0.1129,
+          "avg_R_double_costs": 0.0628,
+          "pf": 1.3,
+          "t": 0.38,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NVDA": {
+          "trades": 35,
+          "win_pct": 54.3,
+          "avg_R": 0.1598,
+          "avg_R_before_costs": 0.1943,
+          "avg_R_double_costs": 0.1252,
+          "pf": 1.51,
+          "t": 0.99,
+          "verdict": "PROMISING"
+        },
+        "QQQ": {
+          "trades": 7,
+          "win_pct": 57.1,
+          "avg_R": 0.5761,
+          "avg_R_before_costs": 0.6164,
+          "avg_R_double_costs": 0.5358,
+          "pf": 2.85,
+          "t": 1.16,
+          "verdict": "PROMISING"
+        },
+        "SQQQ": {
+          "trades": 106,
+          "win_pct": 34.0,
+          "avg_R": -0.012,
+          "avg_R_before_costs": 0.0166,
+          "avg_R_double_costs": -0.0406,
+          "pf": 0.97,
+          "t": -0.11,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "TSLA": {
+          "trades": 51,
+          "win_pct": 54.9,
+          "avg_R": 0.2756,
+          "avg_R_before_costs": 0.2933,
+          "avg_R_double_costs": 0.258,
+          "pf": 2.08,
+          "t": 2.06,
+          "verdict": "PROMISING"
+        }
+      },
+      "by_year": {
+        "2021": {
+          "trades": 67,
+          "win_pct": 41.8,
+          "avg_R": -0.0285,
+          "avg_R_before_costs": 0.0044,
+          "avg_R_double_costs": -0.0614,
+          "pf": 0.92,
+          "t": -0.27
+        },
+        "2022": {
+          "trades": 114,
+          "win_pct": 39.5,
+          "avg_R": 0.057,
+          "avg_R_before_costs": 0.1074,
+          "avg_R_double_costs": 0.0066,
+          "pf": 1.13,
+          "t": 0.53
+        },
+        "2023": {
+          "trades": 54,
+          "win_pct": 37.0,
+          "avg_R": -0.0241,
+          "avg_R_before_costs": 0.0377,
+          "avg_R_double_costs": -0.0858,
+          "pf": 0.95,
+          "t": -0.17
+        },
+        "2024": {
+          "trades": 90,
+          "win_pct": 47.8,
+          "avg_R": -0.0364,
+          "avg_R_before_costs": 0.0303,
+          "avg_R_double_costs": -0.1032,
+          "pf": 0.91,
+          "t": -0.34
+        },
+        "2025": {
+          "trades": 107,
+          "win_pct": 51.4,
+          "avg_R": 0.1751,
+          "avg_R_before_costs": 0.2085,
+          "avg_R_double_costs": 0.1417,
+          "pf": 1.54,
+          "t": 1.76
+        },
+        "2026": {
+          "trades": 102,
+          "win_pct": 34.3,
+          "avg_R": -0.1464,
+          "avg_R_before_costs": -0.1194,
+          "avg_R_double_costs": -0.1733,
+          "pf": 0.65,
+          "t": -1.76
+        }
+      },
+      "verdict": "PROMISING"
+    },
+    "RSI2_5": {
+      "family": "mean reversion",
+      "note": "5-min RSI(2) < 5 while above prior close; stop 0.3 ATR",
+      "lookahead": "PASS",
+      "all": {
+        "trades": 5924,
+        "win_pct": 43.7,
+        "avg_R": -0.0401,
+        "avg_R_before_costs": 0.0217,
+        "avg_R_double_costs": -0.102,
+        "pf": 0.9,
+        "t": -3.37
+      },
+      "dev": {
+        "trades": 2638,
+        "win_pct": 44.1,
+        "avg_R": -0.033,
+        "avg_R_before_costs": 0.0295,
+        "avg_R_double_costs": -0.0955,
+        "pf": 0.92,
+        "t": -1.82
+      },
+      "test": {
+        "trades": 3286,
+        "win_pct": 43.4,
+        "avg_R": -0.0459,
+        "avg_R_before_costs": 0.0155,
+        "avg_R_double_costs": -0.1073,
+        "pf": 0.88,
+        "t": -2.92
+      },
+      "account": {
+        "trades": 3368,
+        "net_usd": -19885.0,
+        "max_drawdown_usd": 22160.0,
+        "days_traded_pct": 97.9
+      },
+      "by_symbol": {
+        "AAPL": {
+          "trades": 672,
+          "win_pct": 42.0,
+          "avg_R": -0.0934,
+          "avg_R_before_costs": -0.0246,
+          "avg_R_double_costs": -0.1622,
+          "pf": 0.77,
+          "t": -2.74,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "ASTS": {
+          "trades": 333,
+          "win_pct": 42.6,
+          "avg_R": 0.0168,
+          "avg_R_before_costs": 0.0531,
+          "avg_R_double_costs": -0.0194,
+          "pf": 1.05,
+          "t": 0.33,
+          "verdict": "PROMISING"
+        },
+        "EWZ": {
+          "trades": 698,
+          "win_pct": 43.6,
+          "avg_R": -0.0853,
+          "avg_R_before_costs": 0.0187,
+          "avg_R_double_costs": -0.1894,
+          "pf": 0.79,
+          "t": -2.52,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "IREN": {
+          "trades": 317,
+          "win_pct": 47.9,
+          "avg_R": 0.065,
+          "avg_R_before_costs": 0.1202,
+          "avg_R_double_costs": 0.0098,
+          "pf": 1.19,
+          "t": 1.22,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "MARA": {
+          "trades": 647,
+          "win_pct": 39.4,
+          "avg_R": -0.0961,
+          "avg_R_before_costs": -0.0408,
+          "avg_R_double_costs": -0.1514,
+          "pf": 0.77,
+          "t": -2.66,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NFLX": {
+          "trades": 604,
+          "win_pct": 45.5,
+          "avg_R": 0.0004,
+          "avg_R_before_costs": 0.0579,
+          "avg_R_double_costs": -0.0571,
+          "pf": 1.0,
+          "t": 0.01,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NVDA": {
+          "trades": 688,
+          "win_pct": 45.8,
+          "avg_R": 0.0114,
+          "avg_R_before_costs": 0.0726,
+          "avg_R_double_costs": -0.0498,
+          "pf": 1.03,
+          "t": 0.33,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "QQQ": {
+          "trades": 706,
+          "win_pct": 42.5,
+          "avg_R": -0.1136,
+          "avg_R_before_costs": -0.0207,
+          "avg_R_double_costs": -0.2065,
+          "pf": 0.74,
+          "t": -3.28,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "SQQQ": {
+          "trades": 609,
+          "win_pct": 41.2,
+          "avg_R": -0.0058,
+          "avg_R_before_costs": 0.0244,
+          "avg_R_double_costs": -0.0361,
+          "pf": 0.99,
+          "t": -0.15,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "TSLA": {
+          "trades": 650,
+          "win_pct": 48.2,
+          "avg_R": -0.0059,
+          "avg_R_before_costs": 0.0273,
+          "avg_R_double_costs": -0.0391,
+          "pf": 0.98,
+          "t": -0.17,
+          "verdict": "DOES NOT HOLD UP"
+        }
+      },
+      "by_year": {
+        "2021": {
+          "trades": 879,
+          "win_pct": 44.5,
+          "avg_R": -0.0371,
+          "avg_R_before_costs": 0.0294,
+          "avg_R_double_costs": -0.1036,
+          "pf": 0.91,
+          "t": -1.21
+        },
+        "2022": {
+          "trades": 845,
+          "win_pct": 47.0,
+          "avg_R": 0.0314,
+          "avg_R_before_costs": 0.0826,
+          "avg_R_double_costs": -0.0198,
+          "pf": 1.08,
+          "t": 0.94
+        },
+        "2023": {
+          "trades": 914,
+          "win_pct": 41.0,
+          "avg_R": -0.0886,
+          "avg_R_before_costs": -0.0195,
+          "avg_R_double_costs": -0.1577,
+          "pf": 0.79,
+          "t": -2.92
+        },
+        "2024": {
+          "trades": 1120,
+          "win_pct": 44.5,
+          "avg_R": -0.0073,
+          "avg_R_before_costs": 0.0589,
+          "avg_R_double_costs": -0.0735,
+          "pf": 0.98,
+          "t": -0.26
+        },
+        "2025": {
+          "trades": 1122,
+          "win_pct": 42.2,
+          "avg_R": -0.0787,
+          "avg_R_before_costs": -0.0155,
+          "avg_R_double_costs": -0.1419,
+          "pf": 0.81,
+          "t": -2.97
+        },
+        "2026": {
+          "trades": 1044,
+          "win_pct": 43.5,
+          "avg_R": -0.0519,
+          "avg_R_before_costs": 0.0023,
+          "avg_R_double_costs": -0.1062,
+          "pf": 0.86,
+          "t": -1.9
+        }
+      },
+      "verdict": "DOES NOT HOLD UP"
+    },
+    "RSI2_10": {
+      "family": "mean reversion",
+      "note": "5-min RSI(2) < 10 while above prior close; stop 0.3 ATR",
+      "lookahead": "PASS",
+      "all": {
+        "trades": 7357,
+        "win_pct": 41.9,
+        "avg_R": -0.0559,
+        "avg_R_before_costs": 0.0056,
+        "avg_R_double_costs": -0.1174,
+        "pf": 0.87,
+        "t": -5.03
+      },
+      "dev": {
+        "trades": 3325,
+        "win_pct": 43.3,
+        "avg_R": -0.0395,
+        "avg_R_before_costs": 0.0227,
+        "avg_R_double_costs": -0.1017,
+        "pf": 0.91,
+        "t": -2.38
+      },
+      "test": {
+        "trades": 4032,
+        "win_pct": 40.8,
+        "avg_R": -0.0695,
+        "avg_R_before_costs": -0.0086,
+        "avg_R_double_costs": -0.1304,
+        "pf": 0.84,
+        "t": -4.65
+      },
+      "account": {
+        "trades": 3783,
+        "net_usd": -49342.0,
+        "max_drawdown_usd": 51942.0,
+        "days_traded_pct": 99.8
+      },
+      "by_symbol": {
+        "AAPL": {
+          "trades": 848,
+          "win_pct": 41.4,
+          "avg_R": -0.1024,
+          "avg_R_before_costs": -0.0336,
+          "avg_R_double_costs": -0.1712,
+          "pf": 0.76,
+          "t": -3.26,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "ASTS": {
+          "trades": 412,
+          "win_pct": 41.0,
+          "avg_R": 0.0148,
+          "avg_R_before_costs": 0.0497,
+          "avg_R_double_costs": -0.0201,
+          "pf": 1.04,
+          "t": 0.3,
+          "verdict": "PROMISING"
+        },
+        "EWZ": {
+          "trades": 806,
+          "win_pct": 42.2,
+          "avg_R": -0.0956,
+          "avg_R_before_costs": 0.0082,
+          "avg_R_double_costs": -0.1994,
+          "pf": 0.78,
+          "t": -2.93,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "IREN": {
+          "trades": 394,
+          "win_pct": 39.8,
+          "avg_R": -0.0357,
+          "avg_R_before_costs": 0.0197,
+          "avg_R_double_costs": -0.0912,
+          "pf": 0.92,
+          "t": -0.71,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "MARA": {
+          "trades": 807,
+          "win_pct": 38.0,
+          "avg_R": -0.0656,
+          "avg_R_before_costs": -0.0097,
+          "avg_R_double_costs": -0.1216,
+          "pf": 0.85,
+          "t": -1.88,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NFLX": {
+          "trades": 758,
+          "win_pct": 43.5,
+          "avg_R": -0.0243,
+          "avg_R_before_costs": 0.0331,
+          "avg_R_double_costs": -0.0817,
+          "pf": 0.94,
+          "t": -0.69,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NVDA": {
+          "trades": 860,
+          "win_pct": 44.4,
+          "avg_R": -0.0082,
+          "avg_R_before_costs": 0.0526,
+          "avg_R_double_costs": -0.0691,
+          "pf": 0.98,
+          "t": -0.26,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "QQQ": {
+          "trades": 896,
+          "win_pct": 42.6,
+          "avg_R": -0.1063,
+          "avg_R_before_costs": -0.0131,
+          "avg_R_double_costs": -0.1994,
+          "pf": 0.76,
+          "t": -3.43,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "SQQQ": {
+          "trades": 750,
+          "win_pct": 39.9,
+          "avg_R": -0.0422,
+          "avg_R_before_costs": -0.012,
+          "avg_R_double_costs": -0.0724,
+          "pf": 0.9,
+          "t": -1.17,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "TSLA": {
+          "trades": 826,
+          "win_pct": 44.6,
+          "avg_R": -0.0416,
+          "avg_R_before_costs": -0.0086,
+          "avg_R_double_costs": -0.0746,
+          "pf": 0.9,
+          "t": -1.3,
+          "verdict": "DOES NOT HOLD UP"
+        }
+      },
+      "by_year": {
+        "2021": {
+          "trades": 1077,
+          "win_pct": 42.8,
+          "avg_R": -0.0616,
+          "avg_R_before_costs": 0.0051,
+          "avg_R_double_costs": -0.1284,
+          "pf": 0.85,
+          "t": -2.16
+        },
+        "2022": {
+          "trades": 1085,
+          "win_pct": 45.7,
+          "avg_R": -0.0052,
+          "avg_R_before_costs": 0.0455,
+          "avg_R_double_costs": -0.0559,
+          "pf": 0.99,
+          "t": -0.18
+        },
+        "2023": {
+          "trades": 1163,
+          "win_pct": 41.4,
+          "avg_R": -0.051,
+          "avg_R_before_costs": 0.0178,
+          "avg_R_double_costs": -0.1199,
+          "pf": 0.88,
+          "t": -1.81
+        },
+        "2024": {
+          "trades": 1372,
+          "win_pct": 41.0,
+          "avg_R": -0.0537,
+          "avg_R_before_costs": 0.0118,
+          "avg_R_double_costs": -0.1192,
+          "pf": 0.87,
+          "t": -2.04
+        },
+        "2025": {
+          "trades": 1409,
+          "win_pct": 41.2,
+          "avg_R": -0.0897,
+          "avg_R_before_costs": -0.0273,
+          "avg_R_double_costs": -0.1522,
+          "pf": 0.79,
+          "t": -3.61
+        },
+        "2026": {
+          "trades": 1251,
+          "win_pct": 40.2,
+          "avg_R": -0.064,
+          "avg_R_before_costs": -0.0099,
+          "avg_R_double_costs": -0.1181,
+          "pf": 0.85,
+          "t": -2.41
+        }
+      },
+      "verdict": "DOES NOT HOLD UP"
+    },
+    "PULL9": {
+      "family": "pullback",
+      "note": "trend day, touch and hold 9 EMA; stop bar low - 0.05 ATR",
+      "lookahead": "PASS",
+      "all": {
+        "trades": 7927,
+        "win_pct": 35.4,
+        "avg_R": -0.1331,
+        "avg_R_before_costs": 0.0499,
+        "avg_R_double_costs": -0.3161,
+        "pf": 0.79,
+        "t": -9.39
+      },
+      "dev": {
+        "trades": 3642,
+        "win_pct": 36.6,
+        "avg_R": -0.1073,
+        "avg_R_before_costs": 0.0791,
+        "avg_R_double_costs": -0.2938,
+        "pf": 0.83,
+        "t": -5.03
+      },
+      "test": {
+        "trades": 4285,
+        "win_pct": 34.3,
+        "avg_R": -0.155,
+        "avg_R_before_costs": 0.0251,
+        "avg_R_double_costs": -0.335,
+        "pf": 0.75,
+        "t": -8.19
+      },
+      "account": {
+        "trades": 3860,
+        "net_usd": -42318.0,
+        "max_drawdown_usd": 46646.0,
+        "days_traded_pct": 99.9
+      },
+      "by_symbol": {
+        "AAPL": {
+          "trades": 963,
+          "win_pct": 30.7,
+          "avg_R": -0.2276,
+          "avg_R_before_costs": -0.0435,
+          "avg_R_double_costs": -0.4118,
+          "pf": 0.66,
+          "t": -5.89,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "ASTS": {
+          "trades": 403,
+          "win_pct": 36.2,
+          "avg_R": -0.0233,
+          "avg_R_before_costs": 0.0737,
+          "avg_R_double_costs": -0.1204,
+          "pf": 0.96,
+          "t": -0.38,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "EWZ": {
+          "trades": 897,
+          "win_pct": 36.1,
+          "avg_R": -0.2316,
+          "avg_R_before_costs": 0.0867,
+          "avg_R_double_costs": -0.55,
+          "pf": 0.67,
+          "t": -5.34,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "IREN": {
+          "trades": 417,
+          "win_pct": 32.4,
+          "avg_R": -0.1922,
+          "avg_R_before_costs": -0.0219,
+          "avg_R_double_costs": -0.3624,
+          "pf": 0.7,
+          "t": -3.0,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "MARA": {
+          "trades": 872,
+          "win_pct": 37.7,
+          "avg_R": -0.0562,
+          "avg_R_before_costs": 0.1063,
+          "avg_R_double_costs": -0.2188,
+          "pf": 0.91,
+          "t": -1.3,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NFLX": {
+          "trades": 758,
+          "win_pct": 37.2,
+          "avg_R": -0.1135,
+          "avg_R_before_costs": 0.083,
+          "avg_R_double_costs": -0.3101,
+          "pf": 0.83,
+          "t": -2.33,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NVDA": {
+          "trades": 922,
+          "win_pct": 35.0,
+          "avg_R": -0.1477,
+          "avg_R_before_costs": 0.0369,
+          "avg_R_double_costs": -0.3323,
+          "pf": 0.76,
+          "t": -3.62,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "QQQ": {
+          "trades": 980,
+          "win_pct": 36.9,
+          "avg_R": -0.1781,
+          "avg_R_before_costs": 0.0933,
+          "avg_R_double_costs": -0.4494,
+          "pf": 0.72,
+          "t": -4.51,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "SQQQ": {
+          "trades": 839,
+          "win_pct": 36.7,
+          "avg_R": -0.0142,
+          "avg_R_before_costs": 0.0723,
+          "avg_R_double_costs": -0.1007,
+          "pf": 0.97,
+          "t": -0.32,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "TSLA": {
+          "trades": 876,
+          "win_pct": 34.0,
+          "avg_R": -0.0922,
+          "avg_R_before_costs": -0.003,
+          "avg_R_double_costs": -0.1813,
+          "pf": 0.84,
+          "t": -2.27,
+          "verdict": "DOES NOT HOLD UP"
+        }
+      },
+      "by_year": {
+        "2021": {
+          "trades": 1109,
+          "win_pct": 37.2,
+          "avg_R": -0.1008,
+          "avg_R_before_costs": 0.1077,
+          "avg_R_double_costs": -0.3093,
+          "pf": 0.84,
+          "t": -2.45
+        },
+        "2022": {
+          "trades": 1262,
+          "win_pct": 34.9,
+          "avg_R": -0.1185,
+          "avg_R_before_costs": 0.0314,
+          "avg_R_double_costs": -0.2685,
+          "pf": 0.8,
+          "t": -3.44
+        },
+        "2023": {
+          "trades": 1271,
+          "win_pct": 37.7,
+          "avg_R": -0.102,
+          "avg_R_before_costs": 0.1015,
+          "avg_R_double_costs": -0.3054,
+          "pf": 0.84,
+          "t": -2.85
+        },
+        "2024": {
+          "trades": 1417,
+          "win_pct": 34.7,
+          "avg_R": -0.1692,
+          "avg_R_before_costs": 0.0315,
+          "avg_R_double_costs": -0.3698,
+          "pf": 0.74,
+          "t": -5.08
+        },
+        "2025": {
+          "trades": 1506,
+          "win_pct": 33.3,
+          "avg_R": -0.1833,
+          "avg_R_before_costs": 0.0046,
+          "avg_R_double_costs": -0.3712,
+          "pf": 0.72,
+          "t": -5.64
+        },
+        "2026": {
+          "trades": 1362,
+          "win_pct": 35.1,
+          "avg_R": -0.1089,
+          "avg_R_before_costs": 0.041,
+          "avg_R_double_costs": -0.2588,
+          "pf": 0.81,
+          "t": -3.36
+        }
+      },
+      "verdict": "DOES NOT HOLD UP"
+    },
+    "PULL20": {
+      "family": "pullback",
+      "note": "trend day, touch and hold 20 EMA; stop bar low - 0.05 ATR",
+      "lookahead": "PASS",
+      "all": {
+        "trades": 6895,
+        "win_pct": 35.1,
+        "avg_R": -0.1686,
+        "avg_R_before_costs": 0.0284,
+        "avg_R_double_costs": -0.3655,
+        "pf": 0.74,
+        "t": -10.16
+      },
+      "dev": {
+        "trades": 3151,
+        "win_pct": 35.4,
+        "avg_R": -0.1505,
+        "avg_R_before_costs": 0.0409,
+        "avg_R_double_costs": -0.342,
+        "pf": 0.76,
+        "t": -6.79
+      },
+      "test": {
+        "trades": 3744,
+        "win_pct": 34.7,
+        "avg_R": -0.1838,
+        "avg_R_before_costs": 0.0178,
+        "avg_R_double_costs": -0.3853,
+        "pf": 0.71,
+        "t": -7.6
+      },
+      "account": {
+        "trades": 3854,
+        "net_usd": -73679.0,
+        "max_drawdown_usd": 73789.0,
+        "days_traded_pct": 99.4
+      },
+      "by_symbol": {
+        "AAPL": {
+          "trades": 860,
+          "win_pct": 33.5,
+          "avg_R": -0.2048,
+          "avg_R_before_costs": -0.0094,
+          "avg_R_double_costs": -0.4003,
+          "pf": 0.68,
+          "t": -5.13,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "ASTS": {
+          "trades": 335,
+          "win_pct": 36.1,
+          "avg_R": -0.0516,
+          "avg_R_before_costs": 0.0471,
+          "avg_R_double_costs": -0.1503,
+          "pf": 0.91,
+          "t": -0.78,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "EWZ": {
+          "trades": 771,
+          "win_pct": 33.3,
+          "avg_R": -0.3548,
+          "avg_R_before_costs": 0.0289,
+          "avg_R_double_costs": -0.7386,
+          "pf": 0.55,
+          "t": -4.74,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "IREN": {
+          "trades": 345,
+          "win_pct": 34.8,
+          "avg_R": -0.1895,
+          "avg_R_before_costs": -0.0001,
+          "avg_R_double_costs": -0.3788,
+          "pf": 0.7,
+          "t": -2.69,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "MARA": {
+          "trades": 733,
+          "win_pct": 34.5,
+          "avg_R": -0.1429,
+          "avg_R_before_costs": 0.0269,
+          "avg_R_double_costs": -0.3126,
+          "pf": 0.78,
+          "t": -3.09,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NFLX": {
+          "trades": 618,
+          "win_pct": 38.2,
+          "avg_R": -0.0886,
+          "avg_R_before_costs": 0.1184,
+          "avg_R_double_costs": -0.2956,
+          "pf": 0.86,
+          "t": -1.46,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "NVDA": {
+          "trades": 834,
+          "win_pct": 34.7,
+          "avg_R": -0.1803,
+          "avg_R_before_costs": -0.0006,
+          "avg_R_double_costs": -0.3601,
+          "pf": 0.71,
+          "t": -4.32,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "QQQ": {
+          "trades": 873,
+          "win_pct": 37.7,
+          "avg_R": -0.172,
+          "avg_R_before_costs": 0.1143,
+          "avg_R_double_costs": -0.4583,
+          "pf": 0.74,
+          "t": -3.84,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "SQQQ": {
+          "trades": 732,
+          "win_pct": 33.9,
+          "avg_R": -0.1137,
+          "avg_R_before_costs": -0.0261,
+          "avg_R_double_costs": -0.2013,
+          "pf": 0.81,
+          "t": -2.54,
+          "verdict": "DOES NOT HOLD UP"
+        },
+        "TSLA": {
+          "trades": 794,
+          "win_pct": 34.8,
+          "avg_R": -0.1092,
+          "avg_R_before_costs": -0.0094,
+          "avg_R_double_costs": -0.2089,
+          "pf": 0.81,
+          "t": -2.63,
+          "verdict": "DOES NOT HOLD UP"
+        }
+      },
+      "by_year": {
+        "2021": {
+          "trades": 937,
+          "win_pct": 36.0,
+          "avg_R": -0.1434,
+          "avg_R_before_costs": 0.0651,
+          "avg_R_double_costs": -0.3519,
+          "pf": 0.78,
+          "t": -3.43
+        },
+        "2022": {
+          "trades": 1110,
+          "win_pct": 34.1,
+          "avg_R": -0.1532,
+          "avg_R_before_costs": 0.0101,
+          "avg_R_double_costs": -0.3166,
+          "pf": 0.76,
+          "t": -4.14
+        },
+        "2023": {
+          "trades": 1104,
+          "win_pct": 36.2,
+          "avg_R": -0.1539,
+          "avg_R_before_costs": 0.0513,
+          "avg_R_double_costs": -0.3591,
+          "pf": 0.75,
+          "t": -4.18
+        },
+        "2024": {
+          "trades": 1202,
+          "win_pct": 35.4,
+          "avg_R": -0.1815,
+          "avg_R_before_costs": 0.0402,
+          "avg_R_double_costs": -0.4033,
+          "pf": 0.72,
+          "t": -4.47
+        },
+        "2025": {
+          "trades": 1312,
+          "win_pct": 34.6,
+          "avg_R": -0.2087,
+          "avg_R_before_costs": 0.0152,
+          "avg_R_double_costs": -0.4327,
+          "pf": 0.68,
+          "t": -4.27
+        },
+        "2026": {
+          "trades": 1230,
+          "win_pct": 34.3,
+          "avg_R": -0.1593,
+          "avg_R_before_costs": -0.0013,
+          "avg_R_double_costs": -0.3173,
+          "pf": 0.74,
+          "t": -4.73
+        }
+      },
+      "verdict": "DOES NOT HOLD UP"
+    }
+  }
+}

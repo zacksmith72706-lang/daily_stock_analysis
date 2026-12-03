@@ -1,0 +1,19 @@
+total_versions,registered_at,version,family,rules
+232,2026-12-02T20:36:16-06:00,LAB1-ORB5,opening range,first close above the 5-min range; stop range low
+233,2026-12-02T20:36:16-06:00,LAB1-ORB15,opening range,baseline: first close above the 15-min range; stop range low
+234,2026-12-02T20:36:16-06:00,LAB1-ORB30,opening range,first close above the 30-min range; stop range low
+235,2026-12-02T20:36:16-06:00,LAB1-PDH,breakout,baseline: close above prior day high; stop 0.5 ATR
+236,2026-12-02T20:36:16-06:00,LAB1-NHV2,breakout,new day high on 2x volume after 10:30 CT; stop 30-min low
+237,2026-12-02T20:36:16-06:00,LAB1-NHV3,breakout,new day high on 3x volume after 10:30 CT; stop 30-min low
+238,2026-12-02T20:36:16-06:00,LAB1-GAPGO2,momentum,"gap >= 2%, close above 15-min high; stop day low"
+239,2026-12-02T20:36:16-06:00,LAB1-GAPGO4,momentum,"gap >= 4%, close above 15-min high; stop day low"
+240,2026-12-02T20:36:16-06:00,LAB1-TREND25,momentum,"after 09:55 CT, above open and VWAP, top quarter of range; stop VWAP"
+241,2026-12-02T20:36:16-06:00,LAB1-TREND10,momentum,"after 09:55 CT, above open and VWAP, top tenth of range; stop VWAP"
+242,2026-12-02T20:36:16-06:00,LAB1-VWAPF50,mean reversion,"0.5 ATR under VWAP, up bar; stop day low - 0.1 ATR"
+243,2026-12-02T20:36:16-06:00,LAB1-VWAPF75,mean reversion,"0.75 ATR under VWAP, up bar; stop day low - 0.1 ATR"
+244,2026-12-02T20:36:16-06:00,LAB1-GAPFILL15,mean reversion,"gap down >= 1.5%, close above first bar high; stop day low"
+245,2026-12-02T20:36:16-06:00,LAB1-GAPFILL30,mean reversion,"gap down >= 3%, close above first bar high; stop day low"
+246,2026-12-02T20:36:16-06:00,LAB1-RSI2_5,mean reversion,5-min RSI(2) < 5 while above prior close; stop 0.3 ATR
+247,2026-12-02T20:36:16-06:00,LAB1-RSI2_10,mean reversion,5-min RSI(2) < 10 while above prior close; stop 0.3 ATR
+248,2026-12-02T20:36:16-06:00,LAB1-PULL9,pullback,"trend day, touch and hold 9 EMA; stop bar low - 0.05 ATR"
+249,2026-12-02T20:36:16-06:00,LAB1-PULL20,pullback,"trend day, touch and hold 20 EMA; stop bar low - 0.05 ATR"
