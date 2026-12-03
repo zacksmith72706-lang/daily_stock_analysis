@@ -16,7 +16,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from strategy_lab import lab
+from strategy_lab import events, lab
 
 KNOWN_BARS = lab.bar_index("08:45")               # 3 bars have closed when the first entry is allowed
 VIX_URL = "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
@@ -110,6 +110,8 @@ def main(argv: list[str] | None = None) -> None:
     a = ap.parse_args(argv)
     rules = lab.load_rules()
     vix = load_vix(a.out / "cache" / "vix.csv")
+    from src.stock_analyzer import StockTrendAnalyzer      # DSA's own score; needs python-dotenv
+    analyzer, fomc = StockTrendAnalyzer(), events.load_fomc(a.out / "fomc_dates.csv")
     tables = []
     for s in rules["watchlist"]:
         p = a.bars / f"{s}_5m_iex.csv"
@@ -125,7 +127,9 @@ def main(argv: list[str] | None = None) -> None:
         leaks = lookahead_failures(days, M, vix)
         if leaks:
             raise SystemExit(f"{s}: look-ahead FAIL on {leaks} sampled days")
-        t = symbol_conditions(days, M, vix)
+        if events.dsa_lookahead_failures(days, M, s, analyzer):
+            raise SystemExit(f"{s}: look-ahead FAIL in the DSA score")
+        t = events.extend(symbol_conditions(days, M, vix), s, days, M, a.out / "cache", fomc, analyzer)
         t.insert(0, "symbol", s)
         tables.append(t)
         print(f"{s}: {len(t)} days, look-ahead PASS", flush=True)
