@@ -1,0 +1,3 @@
+# Large or downloadable research files; the .md/.json reports and variant_log.csv are committed.
+*.csv.gz
+cache/
