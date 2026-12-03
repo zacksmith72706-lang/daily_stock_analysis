@@ -1,0 +1,31 @@
+# Fixed trading rules for the Strategy Lab and the Dealer. No secrets in this file.
+# Never loosen a value to make a strategy look better. Times are America/Chicago.
+account_size: 50000
+max_risk_per_trade: 250
+max_daily_loss: 1000
+max_trades_per_day: 4
+max_position_pct: 75          # one position, % of the account; no margin
+long_only: true
+entry_from: "08:45"
+entry_until: "14:30"
+flat_by: "14:55"
+exits:
+  target_r: 2.0
+  breakeven_at_r: 1.0
+  trail_start_r: 1.5
+  trail_distance_r: 1.0
+profit_lock:
+  after_usd: 500
+  giveback_pct: 50
+costs:
+  slippage_min_per_share: 0.01   # per side
+  slippage_pct: 0.02             # per side, % of price; the larger of the two applies
+  sell_fee_per_share: 0.000195   # assumed regulatory pass-through on sells (check Alpaca's fee page)
+  sell_fee_pct: 0.0028           # assumed, % of sale value
+watchlist: [NVDA, QQQ, SQQQ, IREN, ASTS, MARA, EWZ, PZG, AAPL, TSLA, NFLX]
+research:
+  versions_before_dsa: 231       # strategy versions already tested in Trading Bot V1 + V2
+  dev_until: "2023-12-31"        # test years start the next day
+  min_test_trades: 30
+  min_profit_factor: 1.1
+  min_usable_days: 250           # a stock with fewer is reported, not tested
